@@ -1,0 +1,6 @@
+{
+  "name": "Digilak CRM & AI Business Agent",
+  "description": "Centralized AI business management, client CRM, sales pipeline, and project operations system for Digilak Agency.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
