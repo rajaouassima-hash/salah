@@ -24,10 +24,28 @@ export default defineConfig(() => {
           const distAssets = path.resolve(distDir, 'src/assets');
           if (fs.existsSync(distDir) && fs.existsSync(srcAssets)) {
             fs.cpSync(srcAssets, distAssets, {recursive: true, force: true});
-            const websiteDir = path.resolve(__dirname, 'website');
-            const distWebsiteDir = path.resolve(distDir, 'website');
-            if (fs.existsSync(websiteDir)) {
-              fs.cpSync(websiteDir, distWebsiteDir, {recursive: true, force: true});
+          }
+
+          // Keep the FocusOS app available at /focusos while serving Club Business at /.
+          const websiteDir = path.resolve(__dirname, 'website');
+          const websiteIndex = path.resolve(websiteDir, 'index.html');
+          const websiteAssets = path.resolve(websiteDir, 'assets');
+          const focusosDir = path.resolve(distDir, 'focusos');
+          const distIndex = path.resolve(distDir, 'index.html');
+          const distPublicAssets = path.resolve(distDir, 'assets');
+
+          if (fs.existsSync(distIndex)) {
+            fs.mkdirSync(focusosDir, {recursive: true});
+            fs.copyFileSync(distIndex, path.resolve(focusosDir, 'index.html'));
+          }
+
+          if (fs.existsSync(websiteDir)) {
+            fs.cpSync(websiteDir, path.resolve(distDir, 'website'), {recursive: true, force: true});
+            if (fs.existsSync(websiteAssets)) {
+              fs.cpSync(websiteAssets, distPublicAssets, {recursive: true, force: true});
+            }
+            if (fs.existsSync(websiteIndex)) {
+              fs.copyFileSync(websiteIndex, distIndex);
             }
           }
         },
