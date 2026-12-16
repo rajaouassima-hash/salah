@@ -2,15 +2,11 @@
   "rewrites": [
     {
       "source": "/focusos",
-      "destination": "/index.html"
+      "destination": "/focusos/index.html"
     },
     {
       "source": "/focusos/:path*",
-      "destination": "/index.html"
-    },
-    {
-      "source": "/",
-      "destination": "/website/index.html"
+      "destination": "/focusos/index.html"
     }
   ]
 }
