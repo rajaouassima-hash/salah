@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://salahcoach.ma/sitemap.xml
+Sitemap: https://salah-steel.vercel.app/sitemap.xml
