@@ -1,210 +1,113 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#10251e">
-
-  <title>Club Business by Salah | Formation Marketing Digital & IA</title>
-  <meta name="description" content="Formation 100 % pratique en marketing digital, Meta Ads, stratégie business et IA avec Salah Habchi. Présentiel à Casablanca et Rabat Agdal, ou à distance.">
-  <meta name="keywords" content="formation marketing digital Maroc, Meta Ads, Facebook Ads, intelligence artificielle, coaching business, Salah Habchi">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101813">
+  <title>Salah Coach | Formation Marketing Digital, Business & IA au Maroc</title>
+  <meta name="description" content="Formation pratique en marketing digital, Meta Ads, business et intelligence artificielle avec Salah Habchi. En ligne et en présentiel au Maroc.">
+  <meta name="keywords" content="formation marketing digital Maroc, formation Meta Ads, Facebook Ads, coaching business, intelligence artificielle, Salah Habchi">
   <meta name="author" content="Salah Habchi">
-
-  <meta property="og:title" content="Club Business by Salah">
-  <meta property="og:description" content="Maîtrise le marketing digital. Construis avec l'IA. Développe ton business.">
+  <meta property="og:title" content="Salah Coach — Maîtrise le marketing. Construis avec l'IA.">
+  <meta property="og:description" content="Une formation pratique pour développer tes compétences et faire avancer ton projet.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://salah-steel.vercel.app/">
-
   <link rel="canonical" href="https://salah-steel.vercel.app/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/style.css">
   <script src="assets/script.js" defer></script>
 </head>
-
 <body>
-  <header class="header">
-    <a href="#home" class="logo">CLUB <span>BUSINESS</span><small>BY SALAH</small></a>
+<header class="site-header">
+  <a class="brand" href="#home" aria-label="Salah Coach accueil"><span class="brand-mark">S<span>.</span></span><span class="brand-name">SALAH COACH<small>MARKETING · BUSINESS · IA</small></span></a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+  <nav class="main-nav" id="nav">
+    <a href="#home" data-i18n="nav_home">Accueil</a><a href="#programme" data-i18n="nav_program">Programme</a><a href="#coach" data-i18n="nav_coach">Le formateur</a><a href="#avis" data-i18n="nav_reviews">Avis</a><a href="#faq" data-i18n="nav_faq">FAQ</a>
+  </nav>
+  <div class="header-actions"><select id="language" aria-label="Langue"><option value="fr">FR</option><option value="en">EN</option><option value="ar">AR</option></select><a class="btn btn-small" href="#inscription" data-i18n="nav_cta">Réserver ma place</a></div>
+</header>
 
-    <nav class="nav" id="nav">
-      <a href="#home" data-i18n="nav_home">Accueil</a>
-      <a href="#formation" data-i18n="nav_training">Formation</a>
-      <a href="#modalites">Villes & formats</a>
-      <a href="#coaching" data-i18n="nav_coaching">Coaching</a>
-      <a href="#about" data-i18n="nav_about">À propos</a>
-      <a href="#contact" data-i18n="nav_contact">Contact</a>
-    </nav>
+<main>
+<section class="hero section" id="home">
+  <div class="hero-copy">
+    <div class="eyebrow"><span class="eyebrow-dot"></span><span data-i18n="hero_tag">FORMATION PRATIQUE · MAROC & À DISTANCE</span></div>
+    <h1 data-i18n="hero_title">Maîtrise le marketing digital. <em>Construis avec l'IA.</em> Développe ton business.</h1>
+    <p class="hero-lead" data-i18n="hero_desc">Passe de la théorie à l'action : apprends à construire une offre, attirer des clients, lancer des campagnes et utiliser l'intelligence artificielle dans tes projets.</p>
+    <div class="hero-ctas"><a class="btn" href="#inscription" data-i18n="hero_cta">Je réserve ma place <span>↗</span></a><a class="text-cta" href="#programme" data-i18n="hero_secondary">Découvrir le programme <span>↓</span></a></div>
+    <div class="hero-proof"><div class="proof-avatars"><span>SH</span><span>5+</span><span>IA</span></div><p><strong data-i18n="proof_title">Apprendre en construisant.</strong><br><span data-i18n="proof_desc">Des compétences appliquées à ton propre projet.</span></p></div>
+  </div>
+  <div class="hero-visual">
+    <div class="visual-orbit orbit-one"></div><div class="visual-orbit orbit-two"></div>
+    <div class="visual-card main-visual-card"><div class="visual-top"><span class="live-dot"></span> SALAH COACH <span class="visual-year">2026</span></div><div class="visual-monogram">S<span>.</span></div><div class="visual-caption"><span>STRATEGY</span><span>CREATIVE</span><span>GROWTH</span></div></div>
+    <div class="float-card float-top"><span class="float-icon">↗</span><span><b>Marketing</b><small>Stratégie & acquisition</small></span></div>
+    <div class="float-card float-bottom"><span class="float-icon">✳</span><span><b>AI Workflow</b><small>Créer · automatiser · avancer</small></span></div>
+    <div class="visual-note">BUILD SKILLS. BUILD BUSINESS.</div>
+  </div>
+</section>
 
-    <div class="header-actions">
-      <select id="language" aria-label="Choose language">
-        <option value="fr">FR</option>
-        <option value="en">EN</option>
-        <option value="ar">AR</option>
-      </select>
-      <a class="button button-small" href="#formation" data-i18n="nav_cta">Commencer</a>
-      <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
-    </div>
-  </header>
+<section class="proof-strip"><div><strong>5+</strong><span data-i18n="stat_years">années d'expérience terrain</span></div><i></i><div><strong>100%</strong><span data-i18n="stat_practical">approche pratique</span></div><i></i><div><strong>2 mois</strong><span data-i18n="stat_duration">pour apprendre et appliquer</span></div><i></i><div><strong>3</strong><span data-i18n="stat_languages">langues disponibles</span></div></section>
 
-  <main>
-    <section class="hero section" id="home">
-      <div class="hero-content">
-        <span class="eyebrow" data-i18n="hero_label">FORMATION • BUSINESS • INTELLIGENCE ARTIFICIELLE</span>
-        <h1 data-i18n="hero_title">Maîtrise le marketing digital. Construis avec l'IA. Développe ton business.</h1>
-        <p data-i18n="hero_text">Une formation pratique pour apprendre à lancer un projet, attirer des clients et développer une activité grâce au marketing digital et à l'IA.</p>
+<section class="section intro-section"><div class="section-kicker" data-i18n="intro_kicker">CE QUI CHANGE TOUT</div><h2 data-i18n="intro_title">Tu n'as pas besoin de plus de théorie. Tu as besoin d'une <em>méthode.</em></h2><p data-i18n="intro_desc">Chaque notion doit servir à prendre une décision, créer quelque chose, tester une idée ou améliorer un résultat. C'est le principe de Salah Coach.</p></section>
 
-        <div class="hero-actions">
-          <a href="#formation" class="button" data-i18n="hero_cta">Découvrir la formation</a>
-          <a href="#about" class="button button-outline" data-i18n="hero_secondary">Découvrir Salah</a>
-        </div>
+<section class="section programme-section" id="programme">
+  <div class="section-heading"><div><div class="section-kicker" data-i18n="program_kicker">CHOISIS TON PARCOURS</div><h2 data-i18n="program_title">Un programme. <em>Des applications réelles.</em></h2></div><p data-i18n="program_desc">Pour les personnes qui veulent lancer un projet, développer une activité ou acquérir une compétence recherchée.</p></div>
+  <div class="offer-grid">
+    <article class="offer-card offer-featured"><div class="offer-label"><span>01 / GROUP TRAINING</span><b data-i18n="popular">PROGRAMME PRINCIPAL</b></div><div class="offer-icon">↗</div><h3 data-i18n="group_title">Formation Groupe</h3><p data-i18n="group_desc">Un parcours guidé pour maîtriser les fondamentaux et appliquer le marketing digital à un vrai projet.</p><ul><li data-i18n="g1">Marketing digital & stratégie business</li><li data-i18n="g2">Meta Ads, acquisition & retargeting</li><li data-i18n="g3">Offre, positionnement & tunnel de vente</li><li data-i18n="g4">Création de contenu, hooks & creatives</li><li data-i18n="g5">Outils IA, automatisation & productivité</li><li data-i18n="g6">Exercices pratiques, sessions live & replays</li></ul><div class="offer-price"><strong>429 <small>DH</small></strong><span data-i18n="per_month">/ mois</span></div><p class="price-note" data-i18n="price_note">2 mois · 858 DH au total</p><a class="btn btn-block" href="#inscription" data-i18n="join_group">Rejoindre la formation <span>↗</span></a></article>
+    <article class="offer-card"><div class="offer-label"><span>02 / PRIVATE SUPPORT</span><b class="label-outline" data-i18n="personalized">PERSONNALISÉ</b></div><div class="offer-icon">◎</div><h3 data-i18n="one_title">Coaching One-to-One</h3><p data-i18n="one_desc">Un accompagnement individuel concentré sur ton projet, tes blocages et tes prochaines décisions.</p><ul><li data-i18n="o1">Diagnostic de ton projet ou business</li><li data-i18n="o2">Audit marketing et acquisition</li><li data-i18n="o3">Clarification de l'offre et du positionnement</li><li data-i18n="o4">Plan d'action adapté à tes objectifs</li><li data-i18n="o5">Recommandations concrètes et priorisées</li></ul><div class="offer-price"><strong class="on-request" data-i18n="on_request">Sur demande</strong></div><p class="price-note" data-i18n="one_note">Format et tarif définis selon ton besoin.</p><a class="btn btn-outline btn-block" href="#inscription" data-i18n="book_coaching">Demander un coaching <span>↗</span></a></article>
+  </div>
+</section>
 
-        <div class="hero-stats">
-          <div><strong>5+</strong><span data-i18n="stat_experience">Années d'expérience</span></div>
-          <div><strong>100%</strong><span data-i18n="stat_practical">Pratique</span></div>
-          <div><strong>3</strong><span data-i18n="stat_languages">Langues disponibles</span></div>
-        </div>
-      </div>
+<section class="section curriculum-section">
+  <div class="section-heading"><div><div class="section-kicker" data-i18n="curr_kicker">CE QUE TU VAS APPRENDRE</div><h2 data-i18n="curr_title">Les compétences pour <em>passer à l'action.</em></h2></div><p data-i18n="curr_desc">Un programme transversal : comprendre le business, attirer l'attention, convertir et mesurer.</p></div>
+  <div class="module-grid">
+    <article><span>01</span><div><h3 data-i18n="m1_title">Business & marché</h3><p data-i18n="m1_desc">Client idéal, étude de marché, positionnement, proposition de valeur et construction d'une offre.</p></div><b>↗</b></article>
+    <article><span>02</span><div><h3 data-i18n="m2_title">Marketing digital</h3><p data-i18n="m2_desc">Stratégie de contenu, parcours client, tunnel de vente, acquisition et fidélisation.</p></div><b>↗</b></article>
+    <article><span>03</span><div><h3 data-i18n="m3_title">Meta Ads & publicité</h3><p data-i18n="m3_desc">Structure de campagnes, ciblage, budget, tracking, tests créatifs et optimisation.</p></div><b>↗</b></article>
+    <article><span>04</span><div><h3 data-i18n="m4_title">Creative strategy</h3><p data-i18n="m4_desc">Hooks, angles, scripts, formats vidéo, tests publicitaires et messages qui convertissent.</p></div><b>↗</b></article>
+    <article><span>05</span><div><h3 data-i18n="m5_title">IA & automatisation</h3><p data-i18n="m5_desc">Utiliser l'IA pour rechercher, produire, organiser et automatiser des tâches utiles.</p></div><b>↗</b></article>
+    <article><span>06</span><div><h3 data-i18n="m6_title">Data & croissance</h3><p data-i18n="m6_desc">KPIs, analyse des campagnes, conversion, rentabilité et décisions basées sur les données.</p></div><b>↗</b></article>
+  </div>
+</section>
 
-      <div class="hero-card">
-        <div class="card-glow"></div>
-        <span class="card-tag">CLUB BUSINESS</span>
-        <div class="hero-symbol">CB<span>+</span></div>
-        <h2 data-i18n="hero_card_title">Transforme tes compétences en résultats.</h2>
-        <p data-i18n="hero_card_text">Marketing. Stratégie. IA. Croissance.</p>
-        <div class="card-bottom">
-          <span>BY SALAH HABCHI</span>
-          <span>2026</span>
-        </div>
-      </div>
-    </section>
+<section class="section format-section" id="format">
+  <div class="section-heading"><div><div class="section-kicker" data-i18n="format_kicker">APPRENDS À TA FAÇON</div><h2 data-i18n="format_title">En direct avec le formateur. <em>Où que tu sois.</em></h2></div><p data-i18n="format_desc">Choisis le format qui correspond à ta situation et à ta disponibilité.</p></div>
+  <div class="format-grid"><article><span class="format-number">01</span><div class="format-symbol">⌂</div><h3 data-i18n="casablanca">Présentiel — Casablanca</h3><p data-i18n="casablanca_desc">Ateliers en salle, exercices guidés et échanges directs. Adresse et prochaines dates confirmées lors de l'inscription.</p><span class="format-tag" data-i18n="in_person">EN PRÉSENTIEL</span></article><article><span class="format-number">02</span><div class="format-symbol">⌖</div><h3 data-i18n="rabat">Présentiel — Rabat Agdal</h3><p data-i18n="rabat_desc">Un format en salle pour apprendre, pratiquer et avancer avec le groupe.</p><span class="format-tag" data-i18n="in_person">EN PRÉSENTIEL</span></article><article><span class="format-number">03</span><div class="format-symbol">◎</div><h3 data-i18n="online">À distance — partout au Maroc</h3><p data-i18n="online_desc">Sessions live interactives, replays et accompagnement à distance.</p><span class="format-tag" data-i18n="online_tag">100% EN LIGNE</span></article></div>
+  <div class="schedule-note"><span>✳</span><p data-i18n="schedule_note"><strong>Organisation :</strong> 2 sessions live par semaine, 2 heures par session. Le calendrier du prochain groupe est communiqué avant confirmation.</p></div>
+</section>
 
-    <section class="section intro">
-      <span class="eyebrow" data-i18n="intro_label">LE BON POINT DE DÉPART</span>
-      <h2 data-i18n="intro_title">Ne te contente pas d'apprendre. Applique.</h2>
-      <p data-i18n="intro_text">Comprends les fondamentaux, construis ton projet, teste tes stratégies et transforme tes connaissances en compétences concrètes.</p>
-    </section>
+<section class="section coach-section" id="coach">
+  <div class="coach-visual"><div class="coach-frame"><div class="coach-initials">SH<span>.</span></div><div class="coach-frame-bottom"><span>SALAH HABCHI</span><span>MEDIA BUYER · ENTREPRENEUR</span></div></div><div class="coach-stamp">META<br>CERTIFIED</div></div>
+  <div class="coach-copy"><div class="section-kicker" data-i18n="coach_kicker">TON FORMATEUR</div><h2 data-i18n="coach_title">Je suis Salah. Je t'aide à transformer tes idées en <em>actions concrètes.</em></h2><p data-i18n="coach_p1">Media Buyer, entrepreneur et formateur en marketing digital, avec plus de 5 ans d'expérience dans la publicité, l'acquisition et le développement de projets.</p><p data-i18n="coach_p2">J'ai travaillé sur des campagnes, des marques et des projets dans plusieurs marchés. Ma méthode relie le marché, le positionnement, l'offre, la création, le funnel, les publicités et les données.</p><p data-i18n="coach_p3">L'objectif : t'apprendre à réfléchir comme un marketeur, exécuter comme un opérateur et prendre des décisions à partir des résultats — pas de promesses faciles.</p><div class="expertise-tags"><span>Meta Ads</span><span>Google Ads</span><span>TikTok Ads</span><span>Growth</span><span>AI Tools</span><span>Tracking & Data</span></div><a class="inline-link" href="#inscription" data-i18n="coach_cta">Apprendre avec Salah <span>↗</span></a></div>
+</section>
 
-    <section class="section programs" id="formation">
-      <div class="section-heading">
-        <div>
-          <span class="eyebrow" data-i18n="program_label">NOS PROGRAMMES</span>
-          <h2 data-i18n="program_title">Choisis ton parcours.</h2>
-        </div>
-        <p data-i18n="program_text">Des programmes orientés vers la pratique et les résultats.</p>
-      </div>
+<section class="section method-section"><div class="section-kicker" data-i18n="method_kicker">LA MÉTHODE SALAH COACH</div><h2 data-i18n="method_title">Comprendre. <em>Exécuter.</em> Mesurer. Progresser.</h2><div class="method-grid"><article><b>01</b><h3 data-i18n="step1">Comprendre</h3><p data-i18n="step1d">Clarifier le marché, le client et le problème à résoudre.</p></article><article><b>02</b><h3 data-i18n="step2">Construire</h3><p data-i18n="step2d">Créer une offre, un message et un parcours cohérents.</p></article><article><b>03</b><h3 data-i18n="step3">Tester</h3><p data-i18n="step3d">Lancer des actions, tester des idées et observer les données.</p></article><article><b>04</b><h3 data-i18n="step4">Optimiser</h3><p data-i18n="step4d">Identifier ce qui fonctionne et améliorer les résultats.</p></article></div></section>
 
-      <div class="program-grid">
-        <article class="program-card featured">
-          <span class="program-number">01 / FORMATION</span>
-          <div class="program-icon">↗</div>
-          <h3 data-i18n="training_title">Formation Groupe</h3>
-          <p data-i18n="training_text">Apprends le marketing digital, les publicités en ligne, la stratégie business et les outils d'intelligence artificielle.</p>
-          <ul>
-            <li data-i18n="training_point1">Marketing digital & stratégie</li>
-            <li data-i18n="training_point2">Meta Ads & acquisition clients</li>
-            <li data-i18n="training_point3">Business & intelligence artificielle</li>
-            <li data-i18n="training_point4">Projets et exercices pratiques</li>
-            <li data-i18n="training_point5">Sessions live et replays</li>
-          </ul>
-          <div class="price">
-            <strong>429 DH</strong><span data-i18n="per_month">/ mois</span>
-          </div>
-          <p class="muted" data-i18n="training_duration">Programme de 2 mois — 858 DH au total.</p>
-          <a class="button button-full" href="#contact" data-i18n="training_cta">Rejoindre la formation</a>
-        </article>
+<section class="section reviews-section" id="avis"><div class="section-heading"><div><div class="section-kicker" data-i18n="reviews_kicker">RETOURS D'EXPÉRIENCE</div><h2 data-i18n="reviews_title">La progression se construit <em>sur le terrain.</em></h2></div><p data-i18n="reviews_desc">Nous publierons ici les retours authentiques des apprenants, avec leur accord.</p></div><div class="review-honesty"><div class="review-mark">“</div><div><h3 data-i18n="honest_title">Des avis réels. Pas de témoignages inventés.</h3><p data-i18n="honest_desc">Cette section est prête à accueillir les retours vérifiés des participants. Aucun résultat ni avis fictif n'est présenté comme une preuve.</p></div></div><div class="review-invite"><div><span class="section-kicker" data-i18n="review_invite_kicker">TU AS SUIVI UNE FORMATION ?</span><h3 data-i18n="review_invite_title">Partage ton expérience.</h3><p data-i18n="review_invite_desc">Ton retour aide les prochains participants à prendre une décision éclairée.</p></div><a class="btn btn-outline" href="#feedback" data-i18n="leave_review">Laisser un avis <span>↗</span></a></div>
+  <form class="feedback-form" id="feedback"><h3 data-i18n="feedback_title">Partager mon avis</h3><div class="form-grid"><label><span data-i18n="first_name">Prénom</span><input name="reviewName" required maxlength="60" placeholder="Ton prénom"></label><label><span data-i18n="rating">Ta note</span><select name="rating" required><option value="">Choisir une note</option><option value="5">★★★★★ — Excellent</option><option value="4">★★★★ — Très bien</option><option value="3">★★★ — Bien</option><option value="2">★★ — À améliorer</option><option value="1">★ — Décevant</option></select></label></div><label><span data-i18n="your_review">Ton commentaire</span><textarea name="reviewText" rows="4" minlength="30" maxlength="600" required placeholder="Décris ton expérience (30 caractères minimum)"></textarea></label><button class="btn btn-outline" type="submit" data-i18n="prepare_review">Préparer mon avis</button><p class="form-status" id="reviewStatus" aria-live="polite"></p><small class="privacy-note" data-i18n="review_privacy">Ton avis ne sera pas publié automatiquement. Il sera préparé pour validation.</small></form>
+</section>
 
-        <article class="program-card" id="coaching">
-          <span class="program-number">02 / ACCOMPAGNEMENT</span>
-          <div class="program-icon">◎</div>
-          <h3 data-i18n="coaching_title">Coaching One-to-One</h3>
-          <p data-i18n="coaching_text">Un accompagnement individuel pour clarifier ton projet, résoudre tes blocages et construire un plan d'action.</p>
-          <ul>
-            <li data-i18n="coaching_point1">Diagnostic de ton projet</li>
-            <li data-i18n="coaching_point2">Analyse de ta stratégie</li>
-            <li data-i18n="coaching_point3">Plan d'action personnalisé</li>
-            <li data-i18n="coaching_point4">Conseils marketing et business</li>
-            <li data-i18n="coaching_point5">Session individuelle</li>
-          </ul>
-          <div class="price"><strong data-i18n="custom_price">Sur demande</strong></div>
-          <p class="muted" data-i18n="coaching_duration">Un accompagnement adapté à ton besoin.</p>
-          <a class="button button-outline button-full" href="#contact" data-i18n="coaching_cta">Réserver mon coaching</a>
-        </article>
-      </div>
-    </section>
+<section class="section faq-section" id="faq"><div class="section-heading"><div><div class="section-kicker" data-i18n="faq_kicker">QUESTIONS FRÉQUENTES</div><h2 data-i18n="faq_title">Tu veux en savoir <em>plus ?</em></h2></div><p data-i18n="faq_desc">Les informations essentielles avant de réserver ta place.</p></div><div class="faq-list">
+  <details><summary data-i18n="q1">La formation est-elle adaptée aux débutants ?</summary><p data-i18n="a1">Oui. Le programme reprend les fondamentaux et avance progressivement vers la mise en pratique. Il convient aussi aux porteurs de projet qui veulent structurer leurs connaissances.</p></details>
+  <details><summary data-i18n="q2">Quelle est la durée et le rythme ?</summary><p data-i18n="a2">Le programme groupe dure 2 mois. Le rythme prévu est de 2 sessions live par semaine, de 2 heures chacune. Le calendrier exact est communiqué avant le démarrage du groupe.</p></details>
+  <details><summary data-i18n="q3">Puis-je suivre la formation à distance ?</summary><p data-i18n="a3">Oui. Tu peux participer en ligne depuis partout au Maroc. Les sessions sont interactives et les replays sont prévus pour revoir les notions.</p></details>
+  <details><summary data-i18n="q4">Est-ce une formation théorique ou pratique ?</summary><p data-i18n="a4">L'approche est orientée pratique : exercices, cas concrets et application sur ton propre projet. Les résultats dépendent de ton implication et de l'exécution après les sessions.</p></details>
+  <details><summary data-i18n="q5">Que comprend le prix de 429 DH par mois ?</summary><p data-i18n="a5">Le tarif concerne le programme groupe de 2 mois, soit 858 DH au total. Les détails du calendrier, des sessions et des replays sont confirmés avant ton inscription.</p></details>
+  <details><summary data-i18n="q6">Comment réserver ma place ?</summary><p data-i18n="a6">Remplis le formulaire ci-dessous avec tes coordonnées et ton objectif. Tu pourras préparer ta demande d'inscription et être recontacté pour confirmer les détails.</p></details>
+</div></section>
 
-    <section class="section" id="modalites">
-      <span class="eyebrow">MODALITÉS DE FORMATION</span>
-      <h2>Apprenez en présentiel à Casablanca ou Rabat, ou à distance.</h2>
-      <p>La même formation, le même programme et la même approche 100 % pratique, quel que soit votre lieu de participation.</p>
-      <div class="skills-grid">
-        <article><span>01 · CASABLANCA</span><h3>Présentiel — Casablanca</h3><p>Ateliers pratiques, exercices guidés, échanges et application directe sur votre projet.</p></article>
-        <article><span>02 · RABAT</span><h3>Présentiel — Rabat Agdal</h3><p>Formation en salle, exercices pratiques, networking et accompagnement direct.</p></article>
-        <article><span>03 · EN LIGNE</span><h3>À distance — partout au Maroc</h3><p>Sessions live interactives, accès aux replays et accompagnement à distance.</p></article>
-      </div>
-      <p style="margin-top:24px"><strong>100 % pratique :</strong> vous travaillez sur des cas concrets et avancez sur votre propre projet, avec des exercices et un plan d'action.</p>
-    </section>
-
-    <section class="section curriculum">
-      <span class="eyebrow" data-i18n="curriculum_label">LE PROGRAMME</span>
-      <h2 data-i18n="curriculum_title">Les compétences que tu vas développer.</h2>
-      <div class="skills-grid">
-        <article><span>01</span><h3>Marketing Digital</h3><p data-i18n="skill1">Comprendre le marché, les clients et les stratégies d'acquisition.</p></article>
-        <article><span>02</span><h3>Meta Ads</h3><p data-i18n="skill2">Créer, lancer et optimiser des campagnes publicitaires.</p></article>
-        <article><span>03</span><h3>Business</h3><p data-i18n="skill3">Construire une offre, un positionnement et un modèle économique.</p></article>
-        <article><span>04</span><h3>Creative Strategy</h3><p data-i18n="skill4">Créer des hooks, des angles marketing et tester des publicités.</p></article>
-        <article><span>05</span><h3>Intelligence Artificielle</h3><p data-i18n="skill5">Utiliser les outils IA pour travailler plus efficacement.</p></article>
-        <article><span>06</span><h3>Growth & Data</h3><p data-i18n="skill6">Mesurer les performances et améliorer les résultats.</p></article>
-      </div>
-    </section>
-
-    <section class="section about" id="about">
-      <div class="about-visual">
-        <div class="about-monogram">SH</div>
-        <span>MARKETING • BUSINESS • GROWTH</span>
-      </div>
-      <div class="about-content">
-        <span class="eyebrow" data-i18n="about_label">QUI SUIS-JE ?</span>
-        <h2>Je suis Salah Habchi. J'aide les entrepreneurs à transformer leurs idées en projets concrets.</h2>
-        <p><strong>Entrepreneur, formateur et spécialiste du marketing digital — 5+ ans d'expérience.</strong></p>
-        <p>Mon expérience s'est construite sur le terrain : lancement de projets, développement de deux marques et participation à l'aventure startup B7R. Ces expériences m'ont appris à confronter une idée au marché, comprendre les clients, construire une offre, tester des stratégies et travailler sur l'acquisition.</p>
-        <p>Certifié par Meta, je partage une approche du marketing digital fondée sur la stratégie, les tests, les données et l'exécution. L'objectif n'est pas de mémoriser des concepts : c'est de savoir les appliquer à son propre projet.</p>
-        <p><strong>Ce que nous travaillons ensemble :</strong> étude de marché, validation d'idée, positionnement, offre, stratégie marketing, création de contenu, Meta Ads, acquisition clients, analyse des performances et outils d'intelligence artificielle.</p>
-        <p><strong>Ma philosophie :</strong> apprendre en faisant, tester sur le terrain et construire un plan d'action réaliste.</p>
-        <div class="expertise">
-          <span>Meta Ads</span><span>Google Ads</span><span>Growth Marketing</span><span>AI Tools</span><span>E-commerce</span>
-        </div>
-        <a href="#contact" class="text-link" data-i18n="about_cta">Travailler avec Salah →</a>
-      </div>
-    </section>
-
-    <section class="section method">
-      <span class="eyebrow" data-i18n="method_label">NOTRE MÉTHODE</span>
-      <h2 data-i18n="method_title">Apprendre. Construire. Progresser.</h2>
-      <div class="method-grid">
-        <article><strong>01</strong><h3 data-i18n="method1_title">Comprendre</h3><p data-i18n="method1_text">Comprendre les concepts et les fondamentaux.</p></article>
-        <article><strong>02</strong><h3 data-i18n="method2_title">Appliquer</h3><p data-i18n="method2_text">Travailler sur des cas concrets et des projets.</p></article>
-        <article><strong>03</strong><h3 data-i18n="method3_title">Analyser</h3><p data-i18n="method3_text">Mesurer les résultats et identifier les améliorations.</p></article>
-        <article><strong>04</strong><h3 data-i18n="method4_title">Progresser</h3><p data-i18n="method4_text">Construire une méthode et continuer à avancer.</p></article>
-      </div>
-    </section>
-
-    <section class="section contact" id="contact">
-      <div>
-        <span class="eyebrow" data-i18n="contact_label">TON PROCHAIN CHAPITRE COMMENCE ICI</span>
-        <h2 data-i18n="contact_title">Prêt à développer ton potentiel ?</h2>
-        <p data-i18n="contact_text">Présente-moi ton projet ou ton objectif. Nous verrons ensemble le programme le plus adapté à tes besoins.</p>
-      </div>
-      <div class="contact-card">
-        <h3 data-i18n="contact_card_title">Parlons de ton projet.</h3>
-        <a href="https://wa.me/212600000000" class="button button-full" target="_blank" rel="noopener" data-i18n="whatsapp_cta">Contacter sur WhatsApp ↗</a>
-        <p class="muted" data-i18n="contact_note">Le contact WhatsApp sera activé avec le numéro professionnel.</p>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <a href="#home" class="logo">CLUB <span>BUSINESS</span><small>BY SALAH</small></a>
-    <p>© 2026 Club Business by Salah. <span data-i18n="rights">Tous droits réservés.</span></p>
-    <a href="#home" data-i18n="back_top">Retour en haut ↑</a>
-  </footer>
-</body>
-</html>
+<section class="section enrollment-section" id="inscription"><div class="enroll-copy"><div class="section-kicker" data-i18n="enroll_kicker">PRÊT À COMMENCER ?</div><h2 data-i18n="enroll_title">Construis tes compétences. <em>Fais avancer ton projet.</em></h2><p data-i18n="enroll_desc">Dis-nous où tu en es et ce que tu veux accomplir. Nous te recontacterons pour confirmer le parcours et les prochaines disponibilités.</p><div class="enroll-facts"><div><b>429 DH</b><span data-i18n="fact_month">par mois · formation groupe</span></div><div><b>858 DH</b><span data-i18n="fact_total">total · 2 mois</span></div></div><div class="secure-note"><span>✓</span><span data-i18n="privacy">Tes informations servent uniquement à traiter ta demande.</span></div></div>
+<form class="enroll-form" id="enrollment"><div class="form-heading"><span class="section-kicker" data-i18n="form_kicker">INSCRIPTION & RENSEIGNEMENTS</span><h3 data-i18n="form_title">Réserve ta place</h3><p data-i18n="form_desc">Quelques informations pour mieux comprendre ton besoin.</p></div>
+  <div class="form-grid"><label><span data-i18n="full_name">Nom complet *</span><input name="name" autocomplete="name" required maxlength="90" placeholder="Ex. Sara El Amrani"></label><label><span data-i18n="phone">Téléphone / WhatsApp *</span><input name="phone" type="tel" autocomplete="tel" required minlength="8" maxlength="20" placeholder="+212 6XX XXX XXX"></label></div>
+  <label><span data-i18n="email">Adresse e-mail *</span><input name="email" type="email" autocomplete="email" required placeholder="nom@exemple.com"></label>
+  <div class="form-grid"><label><span data-i18n="path">Je souhaite *</span><select name="path" required><option value="">Choisir un parcours</option><option value="Formation Groupe">Formation Groupe</option><option value="Coaching One-to-One">Coaching One-to-One</option></select></label><label><span data-i18n="mode">Mode de participation *</span><select name="mode" required><option value="">Choisir un format</option><option value="Présentiel — Casablanca">Présentiel — Casablanca</option><option value="Présentiel — Rabat Agdal">Présentiel — Rabat Agdal</option><option value="À distance">À distance</option></select></label></div>
+  <label><span data-i18n="objective">Ton objectif principal *</span><select name="objective" required><option value="">Sélectionner</option><option value="Lancer mon projet">Lancer mon projet</option><option value="Développer mon business">Développer mon business</option><option value="Maîtriser Meta Ads">Maîtriser Meta Ads</option><option value="Trouver des clients">Trouver des clients</option><option value="Développer mes compétences">Développer mes compétences</option></select></label>
+  <label class="addon-option"><input type="checkbox" name="addon" id="addon"><span class="addon-copy"><b data-i18n="addon_title">Je souhaite aussi des informations sur le pack IA & création de contenu</b><small data-i18n="addon_desc">Option complémentaire — tarif communiqué selon le contenu choisi.</small></span><span class="addon-check">+</span></label>
+  <div class="price-summary"><span data-i18n="estimated_total">Tarif formation groupe</span><strong id="totalPrice">858 DH <small data-i18n="for_two_months">/ 2 mois</small></strong><p id="addonPriceNote" data-i18n="addon_not_included">Option complémentaire sur devis, non incluse dans ce montant.</p></div>
+  <button class="btn btn-block" type="submit" data-i18n="submit_enroll">Préparer ma demande <span>↗</span></button><p class="form-status" id="enrollStatus" aria-live="polite"></p><small class="privacy-note" data-i18n="form_privacy">Aucune demande n'est envoyée automatiquement depuis cette page. Le formulaire prépare un message que tu peux copier.</small>
+</form></section>
+</main>
+<footer class="site-footer"><a class="brand" href="#home"><span class="brand-mark">S<span>.</span></span><span class="brand-name">SALAH COACH<small>MARKETING · BUSINESS · IA</small></span></a><div class="footer-links"><a href="#programme" data-i18n="nav_program">Programme</a><a href="#coach" data-i18n="nav_coach">Le formateur</a><a href="#faq" data-i18n="nav_faq">FAQ</a><a href="#inscription" data-i18n="nav_cta">Réserver ma place</a></div><p>© <span id="year">2026</span> Salah Coach. <span data-i18n="rights">Tous droits réservés.</span></p></footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body></html>
