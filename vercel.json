@@ -1,0 +1,16 @@
+{
+  "rewrites": [
+    {
+      "source": "/focusos",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/focusos/:path*",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/",
+      "destination": "/website/index.html"
+    }
+  ]
+}
