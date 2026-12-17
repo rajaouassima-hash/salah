@@ -20,7 +20,7 @@ const addonPriceLine=document.getElementById("addonPriceLine");
 function updateRegistrationTotal(){const selected=enrollment.querySelector('input[name="addon"]:checked');const withAddon=selected&&selected.value==="yes";totalPrice.textContent=withAddon?"1700 Dhs":"1200 Dhs";addonPriceLine.hidden=!withAddon}
 enrollment.querySelectorAll('input[name="addon"]').forEach(input=>input.addEventListener("change",updateRegistrationTotal));
 // Paste the deployed Google Apps Script Web App URL here to activate Google Sheets.
-const GOOGLE_SHEETS_WEB_APP_URL = "";
+const GOOGLE_SHEETS_WEB_APP_URL = "https://script.google.com/macros/s/AKfycbziZDGbwP3yewOPJJVsrrRhyYwpmxxie9owsXzCwgvtxhGFD22xoixoWtaoi5ZZm0s7cg/exec";
 enrollment.addEventListener("submit",async e=>{
   e.preventDefault();
   if(!enrollment.reportValidity())return;
