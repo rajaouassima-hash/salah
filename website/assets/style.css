@@ -64,3 +64,36 @@ h1,h2,h3{font-family:Manrope,"DM Sans",sans-serif;line-height:1.13;letter-spacin
 @media(max-width:480px){.training-card{padding:20px}.training-card-heading h3{font-size:19px}.training-benefits li{font-size:13px}.training-cta{width:100%}}
 [dir=rtl] .training-card-heading,[dir=rtl] .training-benefits li{direction:rtl}
 [dir=rtl] .training-cta{align-self:flex-start}
+
+/* Blue registration section inspired by the reference layout */
+.session-date{display:inline-flex;align-items:center;gap:13px;margin:5px 0 18px;padding:12px 17px;border:1px solid #cbdcf5;border-radius:10px;background:#fff;color:#1c4f9f;font:800 16px Manrope, sans-serif;box-shadow:0 8px 22px rgba(30,67,125,.06)}
+.session-date span{color:var(--blue)}
+.session-price{display:flex;align-items:baseline;gap:9px;margin-top:25px;color:var(--blue)}
+.session-price strong{font:800 58px Manrope,sans-serif;letter-spacing:-3px}
+.session-price span{font:800 19px Manrope,sans-serif}
+.session-duration{margin-top:-12px!important;font-size:12px!important;color:#62748f!important}
+.enroll-form .form-heading{padding-bottom:18px;border-bottom:1px solid var(--line)}
+.enroll-form .form-heading h3{font-size:26px}
+.choice-field{min-width:0;margin:5px 0 20px;padding:0;border:0}
+.choice-field legend{margin-bottom:11px;font-size:12px;font-weight:800;color:#405575}
+.choice-option{display:flex!important;flex-direction:row!important;align-items:center;gap:11px!important;margin:0 0 9px!important;padding:12px 13px;border:1px solid #dce6f3;border-radius:9px;background:#f8fbff;cursor:pointer;transition:border-color .2s,background .2s}
+.choice-option:has(input:checked){border-color:#8eb2ed;background:#edf4ff}
+.choice-option input{flex:0 0 16px;width:16px!important;height:16px;margin:0;accent-color:var(--blue)}
+.choice-option span{font-size:11px;font-weight:600;color:#405575}
+.addon-panel{margin:20px 0;padding:19px;border:1px solid #cbdcf5;border-radius:13px;background:linear-gradient(145deg,#f3f7ff,#fff)}
+.addon-title-row h4{margin:7px 0 12px;font:800 14px Manrope,sans-serif;color:var(--navy)}
+.addon-title-row h4 strong{display:inline-block;margin-left:5px;color:var(--blue)}
+.addon-services{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0}
+.addon-services span{padding:7px 10px;border:1px solid #d7e3f4;border-radius:7px;background:#fff;color:#315a98;font-size:10px;font-weight:700}
+.addon-panel>p{margin:10px 0 15px;color:var(--muted);font-size:11px;line-height:1.7}
+.addon-choices{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.addon-choices .choice-option{margin:0!important;background:#fff}
+.price-summary{padding:19px;margin:20px 0;border:1px solid #d5e3f7;border-radius:12px;background:#edf4ff}
+.price-summary>span{display:block;margin-bottom:12px;font-size:11px;font-weight:800;color:#405575}
+.price-line{display:flex;justify-content:space-between;align-items:center;padding:7px 0;color:#62748f;font-size:11px}
+.price-line strong{color:var(--navy);font-size:12px}
+.price-total{display:block;margin-top:11px;padding-top:13px;border-top:1px solid #cbdcf5;color:var(--blue);font:800 29px Manrope,sans-serif}
+.form-trust{display:flex;flex-wrap:wrap;gap:9px 15px;margin-top:18px;padding-top:15px;border-top:1px solid var(--line)}
+.form-trust span{color:#62748f;font-size:9px;font-weight:700}
+.form-trust span: first-letter{color:var(--blue)}
+@media(max-width:760px){.session-price strong{font-size:48px}.addon-choices{grid-template-columns:1fr}.form-trust{gap:9px}}

@@ -132,16 +132,46 @@
   <details><summary data-i18n="q6">Comment réserver ma place ?</summary><p data-i18n="a6">Remplis le formulaire ci-dessous avec tes coordonnées et ton objectif. Tu pourras préparer ta demande d'inscription et être recontacté pour confirmer les détails.</p></details>
 </div></section>
 
-<section class="section enrollment-section" id="inscription"><div class="enroll-copy"><div class="section-kicker" data-i18n="enroll_kicker">PRÊT À COMMENCER ?</div><h2 data-i18n="enroll_title">Construis tes compétences. <em>Fais avancer ton projet.</em></h2><p data-i18n="enroll_desc">Dis-nous où tu en es et ce que tu veux accomplir. Nous te recontacterons pour confirmer le parcours et les prochaines disponibilités.</p><div class="enroll-facts"><div><b>429 DH</b><span data-i18n="fact_month">par mois · formation groupe</span></div><div><b>858 DH</b><span data-i18n="fact_total">total · 2 mois</span></div></div><div class="secure-note"><span>✓</span><span data-i18n="privacy">Tes informations servent uniquement à traiter ta demande.</span></div></div>
-<form class="enroll-form" id="enrollment"><div class="form-heading"><span class="section-kicker" data-i18n="form_kicker">INSCRIPTION & RENSEIGNEMENTS</span><h3 data-i18n="form_title">Réserve ta place</h3><p data-i18n="form_desc">Quelques informations pour mieux comprendre ton besoin.</p></div>
-  <div class="form-grid"><label><span data-i18n="full_name">Nom complet *</span><input name="name" autocomplete="name" required maxlength="90" placeholder="Ex. Sara El Amrani"></label><label><span data-i18n="phone">Téléphone / WhatsApp *</span><input name="phone" type="tel" autocomplete="tel" required minlength="8" maxlength="20" placeholder="+212 6XX XXX XXX"></label></div>
-  <label><span data-i18n="email">Adresse e-mail *</span><input name="email" type="email" autocomplete="email" required placeholder="nom@exemple.com"></label>
-  <div class="form-grid"><label><span data-i18n="path">Je souhaite *</span><select name="path" required><option value="" data-i18n="choose_path">Choisir un parcours</option><option value="Formation Groupe" data-i18n="opt_group">Formation Groupe</option><option value="Coaching One-to-One" data-i18n="opt_coaching">Coaching One-to-One</option></select></label><label><span data-i18n="mode">Mode de participation *</span><select name="mode" required><option value="" data-i18n="choose_mode">Choisir un format</option><option value="Présentiel — Casablanca" data-i18n="opt_casa">Présentiel — Casablanca</option><option value="Présentiel — Rabat Agdal" data-i18n="opt_rabat">Présentiel — Rabat Agdal</option><option value="À distance" data-i18n="opt_online">À distance</option></select></label></div>
-  <label><span data-i18n="objective">Ton objectif principal *</span><select name="objective" required><option value="" data-i18n="choose_objective">Sélectionner</option><option value="Lancer mon projet" data-i18n="opt_launch">Lancer mon projet</option><option value="Développer mon business" data-i18n="opt_grow">Développer mon business</option><option value="Maîtriser Meta Ads" data-i18n="opt_meta">Maîtriser Meta Ads</option><option value="Trouver des clients" data-i18n="opt_clients">Trouver des clients</option><option value="Développer mes compétences" data-i18n="opt_skills">Développer mes compétences</option></select></label>
-  <label class="addon-option"><input type="checkbox" name="addon" id="addon"><span class="addon-copy"><b data-i18n="addon_title">Je souhaite aussi des informations sur le pack IA & création de contenu</b><small data-i18n="addon_desc">Option complémentaire — tarif communiqué selon le contenu choisi.</small></span><span class="addon-check">+</span></label>
-  <div class="price-summary"><span data-i18n="estimated_total">Tarif formation groupe</span><strong id="totalPrice">858 DH <small data-i18n="for_two_months">/ 2 mois</small></strong><p id="addonPriceNote" data-i18n="addon_not_included">Option complémentaire sur devis, non incluse dans ce montant.</p></div>
-  <button class="btn btn-block" type="submit" data-i18n="submit_enroll">Préparer ma demande <span>↗</span></button><p class="form-status" id="enrollStatus" aria-live="polite"></p><small class="privacy-note" data-i18n="form_privacy">Aucune demande n'est envoyée automatiquement depuis cette page. Le formulaire prépare un message que tu peux copier.</small>
-</form></section>
+<section class="section enrollment-section" id="inscription">
+  <div class="enroll-copy">
+    <div class="section-kicker">PROCHAINE SESSION</div>
+    <h2>Réservez votre place <em>maintenant.</em></h2>
+    <div class="session-date">13 Déc 2026 <span>→</span> 27 Déc 2026</div>
+    <p>Places limitées — Notre équipe vous contactera pour finaliser l'inscription.</p>
+    <div class="session-price"><strong>1200</strong><span>Dhs</span></div>
+    <p class="session-duration">Formation initiale — 5 semaines</p>
+    <div class="enroll-facts"><div><b>Présentiel</b><span>À Casablanca</span></div><div><b>À distance</b><span>En ligne</span></div></div>
+    <div class="secure-note"><span>✓</span><span>Formation 100% pratique · Communauté privée</span></div>
+  </div>
+  <form class="enroll-form" id="enrollment">
+    <div class="form-heading"><span class="section-kicker">PLACES LIMITÉES — INSCRIPTIONS OUVERTES</span><h3>Réservez votre place maintenant</h3><p>Notre équipe vous contactera pour finaliser l'inscription.</p></div>
+    <div class="form-grid">
+      <label><span>Nom complet *</span><input name="name" autocomplete="name" required maxlength="90" placeholder="Jane Smith"></label>
+      <label><span>Téléphone *</span><input name="phone" type="tel" autocomplete="tel" required minlength="8" maxlength="20" placeholder="0600000000"></label>
+    </div>
+    <label><span>Email</span><input name="email" type="email" autocomplete="email" placeholder="jane@example.com"></label>
+    <label><span>Mode de participation *</span><select name="mode" required><option value="">Sélectionner</option><option value="Présentiel">Présentiel</option><option value="À distance">À distance</option></select></label>
+    <fieldset class="choice-field"><legend>Quel est votre objectif principal ?</legend>
+      <label class="choice-option"><input type="radio" name="objective" value="Faire grandir mon business actuel" required><span>Faire grandir mon business actuel</span></label>
+      <label class="choice-option"><input type="radio" name="objective" value="Lancer mon propre projet"><span>Lancer mon propre projet</span></label>
+      <label class="choice-option"><input type="radio" name="objective" value="Vendre et promouvoir mon service ou mon produit"><span>Vendre et promouvoir mon service ou mon produit</span></label>
+    </fieldset>
+    <div class="addon-panel">
+      <div class="addon-title-row"><div><span class="section-kicker">OPTION COMPLÉMENTAIRE</span><h4>Supplément Editing (CapCut + Canva) <strong>+500 Dhs</strong></h4></div></div>
+      <div class="addon-services"><span>Création de contenu vidéo</span><span>Identité visuelle</span></div>
+      <p>Un module complémentaire pour maîtriser la création visuelle et vidéo au service de vos campagnes.</p>
+      <div class="addon-choices">
+        <label class="choice-option"><input type="radio" name="addon" value="yes" required><span>Oui, je suis intéressée</span></label>
+        <label class="choice-option"><input type="radio" name="addon" value="no"><span>Non merci</span></label>
+      </div>
+    </div>
+    <div class="price-summary"><span>Total à régler</span><div class="price-line"><span>Formation</span><strong>1200 Dhs</strong></div><div class="price-line addon-price-line" id="addonPriceLine" hidden><span>Supplément Editing</span><strong>+500 Dhs</strong></div><strong class="price-total" id="totalPrice">1200 Dhs</strong></div>
+    <button class="btn btn-block" type="submit">Réserver ma place <span>↗</span></button>
+    <p class="form-status" id="enrollStatus" aria-live="polite"></p>
+    <small class="privacy-note">En envoyant ce formulaire, vous acceptez d'être contacté par notre équipe.</small>
+    <div class="form-trust"><span>✓ Places limitées</span><span>✓ Communauté privée</span><span>✓ Présentiel & à distance</span><span>✓ 100% pratique</span></div>
+  </form>
+</section>
 </main>
 <footer class="site-footer"><a class="brand" href="#home"><span class="brand-mark">S<span>.</span></span><span class="brand-name">SALAH COACH<small>MARKETING · BUSINESS · IA</small></span></a><div class="footer-links"><a href="#programme" data-i18n="nav_program">Programme</a><a href="#coach" data-i18n="nav_coach">Le formateur</a><a href="#faq" data-i18n="nav_faq">FAQ</a><a href="#inscription" data-i18n="nav_cta">Réserver ma place</a></div><p>© <span id="year">2026</span> Salah Coach. <span data-i18n="rights">Tous droits réservés.</span></p></footer>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
