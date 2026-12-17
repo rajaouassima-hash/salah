@@ -57,7 +57,7 @@ h1,h2,h3{font-family:Manrope,"DM Sans",sans-serif;line-height:1.13;letter-spacin
 .training-card-rabat .training-benefits li:before{color:#c9dcff}
 .training-cta{position:relative;z-index:1;display:inline-flex;align-items:center;justify-content:center;gap:12px;align-self:flex-start;min-height:50px;padding:0 25px;border-radius:999px;font-size:13px;font-weight:800;text-decoration:none;transition:transform .2s,box-shadow .2s}
 .training-cta:hover{transform:translateY(-2px);box-shadow:0 12px 24px rgba(18,54,119,.2)}
-.training-cta span{font-size:19px}
+.training-cta:after{content:"↗";font-size:19px}
 .training-cta-blue{background:var(--blue);color:#fff;box-shadow:0 8px 18px rgba(40,103,216,.2)}
 .training-cta-light{background:#fff;color:#174b9f}
 @media(max-width:760px){.training-showcase{grid-template-columns:1fr;gap:18px}.training-card{padding:25px;border-radius:19px}.training-card-desc{min-height:0}.training-card-heading{gap:13px}.training-icon{flex-basis:48px;width:48px;height:48px}.training-card-heading h3{font-size:21px}}
