@@ -19,6 +19,54 @@ const totalPrice=document.getElementById("totalPrice");
 const addonPriceLine=document.getElementById("addonPriceLine");
 function updateRegistrationTotal(){const selected=enrollment.querySelector('input[name="addon"]:checked');const withAddon=selected&&selected.value==="yes";totalPrice.textContent=withAddon?"1700 Dhs":"1200 Dhs";addonPriceLine.hidden=!withAddon}
 enrollment.querySelectorAll('input[name="addon"]').forEach(input=>input.addEventListener("change",updateRegistrationTotal));
-enrollment.addEventListener("submit",async e=>{e.preventDefault();if(!enrollment.reportValidity())return;const d=new FormData(enrollment);const withAddon=d.get("addon")==="yes";const total=withAddon?1700:1200;const message=["DEMANDE D'INSCRIPTION — SALAH COACH","Prochaine session : 13 Déc 2026 → 27 Déc 2026","Nom complet : "+d.get("name"),"Téléphone : "+d.get("phone"),"Email : "+(d.get("email")||"Non renseigné"),"Mode de participation : "+d.get("mode"),"Objectif : "+d.get("objective"),"Supplément Editing (CapCut + Canva) : "+(withAddon?"Oui (+500 Dhs)":"Non"),"Total à régler : "+total+" Dhs","Formation initiale — 5 semaines"].join("\n");const status=document.getElementById("enrollStatus");try{await copyText(message);status.textContent="Votre demande a été copiée. Collez ce message pour l'envoyer à Salah et finaliser votre inscription.";notify("Demande copiée dans le presse-papiers.")}catch(err){status.textContent="La copie automatique n'est pas disponible. Vous pouvez sélectionner et copier les informations saisies.";notify("Copie non disponible sur cet appareil.")}});
+// Paste the deployed Google Apps Script Web App URL here to activate Google Sheets.
+const GOOGLE_SHEETS_WEB_APP_URL = "";
+enrollment.addEventListener("submit",async e=>{
+  e.preventDefault();
+  if(!enrollment.reportValidity())return;
+  const d=new FormData(enrollment);
+  const withAddon=d.get("addon")==="yes";
+  const total=withAddon?1700:1200;
+  const payload={
+    submittedAt:new Date().toISOString(),
+    session:"13 Déc 2026 → 27 Déc 2026",
+    fullName:String(d.get("name")||"").trim(),
+    phone:String(d.get("phone")||"").trim(),
+    email:String(d.get("email")||"").trim(),
+    participationMode:String(d.get("mode")||""),
+    objective:String(d.get("objective")||""),
+    editingAddon:withAddon?"Oui (+500 Dhs)":"Non",
+    trainingPrice:1200,
+    addonPrice:withAddon?500:0,
+    totalPrice:total,
+    currency:"Dhs",
+    duration:"Formation initiale — 5 semaines",
+    source:window.location.href
+  };
+  const message=["DEMANDE D'INSCRIPTION — SALAH COACH","Prochaine session : "+payload.session,"Nom complet : "+payload.fullName,"Téléphone : "+payload.phone,"Email : "+(payload.email||"Non renseigné"),"Mode de participation : "+payload.participationMode,"Objectif : "+payload.objective,"Supplément Editing (CapCut + Canva) : "+payload.editingAddon,"Total à régler : "+total+" Dhs","Formation initiale — 5 semaines"].join("\\n");
+  const status=document.getElementById("enrollStatus");
+  const submitButton=enrollment.querySelector('button[type="submit"]');
+  if(!GOOGLE_SHEETS_WEB_APP_URL){
+    try{await copyText(message);status.textContent="Le formulaire n'est pas encore connecté à Google Sheets. Votre demande a été copiée en attendant la configuration.";notify("Connexion Google Sheets à configurer.");}
+    catch(err){status.textContent="La connexion Google Sheets n'est pas encore configurée. Réessayez après sa configuration.";}
+    return;
+  }
+  submitButton.disabled=true;
+  submitButton.setAttribute("aria-busy","true");
+  status.textContent="Envoi de votre demande…";
+  try{
+    await fetch(GOOGLE_SHEETS_WEB_APP_URL,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(payload)});
+    status.textContent="Votre demande a été transmise. Notre équipe vérifiera votre inscription et vous contactera.";
+    notify("Demande transmise à Google Sheets.");
+    enrollment.reset();
+    updateRegistrationTotal();
+  }catch(err){
+    status.textContent="L'envoi n'a pas abouti. Veuillez réessayer ou contacter notre équipe.";
+    notify("Erreur d'envoi. Réessayez.");
+  }finally{
+    submitButton.disabled=false;
+    submitButton.removeAttribute("aria-busy");
+  }
+});
 const feedback=document.getElementById("feedback");
 feedback.addEventListener("submit",async e=>{e.preventDefault();if(!feedback.reportValidity())return;const d=new FormData(feedback);const message=["AVIS — SALAH COACH","Prénom : "+d.get("reviewName"),"Note : "+d.get("rating")+"/5","Commentaire : "+d.get("reviewText")].join("\n");try{await copyText(message);document.getElementById("reviewStatus").textContent="Merci. Ton avis a été copié pour être envoyé et vérifié avant publication.";notify("Avis copié. Merci pour ton retour.")}catch(err){document.getElementById("reviewStatus").textContent="Copie indisponible. Merci de copier ton avis manuellement."}});
