@@ -352,3 +352,59 @@ h1,h2,h3{font-family:Manrope,"DM Sans",sans-serif;line-height:1.13;letter-spacin
 .gbs-final small{display:block;margin-top:22px;color:#eaf2ff;font-size:12px}
 @media(max-width:800px){.gbs-skills{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.gbs-program{padding:55px 15px}.gbs-heading{margin-bottom:55px}.gbs-skills{grid-template-columns:1fr}.gbs-skill{padding:23px}.gbs-month{grid-template-columns:1fr;gap:15px;padding:23px}.gbs-month-number{width:57px;height:57px;font-size:22px}.gbs-month-content h4{font-size:20px}.gbs-highlight{margin:8px 0 0}.gbs-final{padding:40px 22px}.gbs-duration span{font-size:10px}}
+
+
+/* Salah Coach — complete programme, outcomes and pricing */
+.sc-program{--sc-blue:#1769e8;--sc-dark:#104bb5;--sc-light:#edf4ff;--sc-text:#172b4d;--sc-muted:#687991;background:#f7faff;color:var(--sc-text);padding:85px 20px;font-family:inherit;overflow:hidden}
+.sc-container{max-width:1120px;margin:auto}
+.sc-hero{text-align:center;max-width:790px;margin:0 auto 80px}
+.sc-eyebrow{display:inline-block;padding:9px 16px;border-radius:30px;background:#e7f0ff;color:var(--sc-blue);font-size:11px;font-weight:800;letter-spacing:1.2px}
+.sc-hero h2{font-size:clamp(34px,5vw,56px);font-weight:850;line-height:1.15;letter-spacing:-1.5px;margin:24px 0 18px}
+.sc-hero h2 span{color:var(--sc-blue)}
+.sc-hero>p{max-width:650px;margin:auto;color:var(--sc-muted);font-size:16px;line-height:1.8}
+.sc-info{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin-top:28px}
+.sc-info span{background:#fff;border:1px solid #dce8fa;padding:12px 17px;border-radius:30px;color:var(--sc-dark);font-size:11px;font-weight:800}
+.sc-section-heading{text-align:center;margin:0 auto 35px}
+.sc-section-heading h3{font-size:clamp(25px,3vw,36px);font-weight:850;margin:17px 0 10px}
+.sc-section-heading p{color:var(--sc-muted);font-size:15px;line-height:1.7}
+.sc-skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.sc-card{padding:27px;background:#fff;border:1px solid #e3ecf9;border-radius:19px;transition:transform .25s,box-shadow .25s,border-color .25s}
+.sc-card:hover{transform:translateY(-5px);border-color:#a9caff;box-shadow:0 12px 35px rgba(23,105,232,.09)}
+.sc-icon{width:49px;height:49px;display:grid;place-items:center;border-radius:14px;background:var(--sc-light);font-size:23px;margin-bottom:18px}
+.sc-card h4{margin:0 0 10px;font-size:17px;font-weight:800}
+.sc-card p{margin:0;color:var(--sc-muted);font-size:14px;line-height:1.75}
+.sc-roadmap-heading{margin-top:100px;margin-bottom:45px}
+.sc-roadmap{display:grid;gap:20px;max-width:900px;margin:auto}
+.sc-month{display:grid;grid-template-columns:80px 1fr;gap:25px;background:#fff;border:1px solid #e3ecf9;border-radius:22px;padding:30px;box-shadow:0 8px 25px rgba(22,61,115,.035)}
+.sc-featured{border:2px solid var(--sc-blue);background:linear-gradient(120deg,#eff6ff,#fff)}
+.sc-number{width:68px;height:68px;display:grid;place-items:center;border-radius:19px;background:var(--sc-light);color:var(--sc-blue);font-size:26px;font-weight:900}
+.sc-month-label{display:inline-block;color:var(--sc-blue);font-size:11px;font-weight:900;letter-spacing:1px;margin:5px 0 12px}
+.sc-month h4{margin:0 0 12px;font-size:23px;font-weight:850}
+.sc-month p,.sc-month li{color:var(--sc-muted);font-size:14px;line-height:1.8}
+.sc-month ul{padding-left:20px;margin:14px 0 0}
+.sc-month li::marker{color:var(--sc-blue)}
+.sc-practical{display:inline-block;margin:0 0 12px 8px;padding:7px 11px;border-radius:20px;background:var(--sc-blue);color:#fff;font-size:10px;font-weight:800}
+.sc-outcomes{max-width:900px;margin:80px auto 0;padding:40px;border-radius:24px;background:#fff;border:1px solid #e3ecf9}
+.sc-outcomes h3{margin:18px 0 25px;font-size:27px;font-weight:850}
+.sc-outcome-grid{display:grid;grid-template-columns:1fr 1fr;gap:17px}
+.sc-outcome-grid div{color:var(--sc-text);font-size:14px;line-height:1.6;font-weight:600}
+.sc-price{margin:85px auto;text-align:center}
+.sc-price h3{font-size:clamp(27px,4vw,38px);margin:18px 0 30px;font-weight:850}
+.sc-price-card{max-width:480px;margin:auto;padding:36px;border-radius:25px;background:#fff;border:1px solid #dce8fa;box-shadow:0 15px 45px rgba(23,105,232,.08)}
+.sc-price-label{color:var(--sc-blue);font-size:11px;font-weight:900;letter-spacing:1px}
+.sc-price-amount{margin-top:20px;color:var(--sc-blue);font-size:54px;font-weight:900;letter-spacing:-2px}
+.sc-price-amount small{font-size:17px;letter-spacing:0;font-weight:700}
+.sc-price-total{margin:5px 0 25px;color:var(--sc-muted);font-size:14px}
+.sc-price-details{display:grid;gap:14px;text-align:left;padding:23px 0;border-top:1px solid #e9eff8}
+.sc-price-details span{font-size:13px;color:var(--sc-text);line-height:1.6}
+.sc-cta{display:inline-flex;justify-content:center;align-items:center;gap:13px;width:100%;padding:17px 25px;border-radius:40px;background:var(--sc-blue);color:#fff;text-decoration:none;font-size:14px;font-weight:800;transition:background .2s,transform .2s}
+.sc-cta:hover{background:var(--sc-dark);transform:translateY(-2px)}
+.sc-final{max-width:900px;margin:auto;padding:55px 30px;text-align:center;border-radius:28px;color:#fff;background:linear-gradient(130deg,#1555c9,#2787f5);box-shadow:0 20px 50px rgba(23,105,232,.18)}
+.sc-final .sc-eyebrow{color:#fff;background:rgba(255,255,255,.17)}
+.sc-final h3{max-width:680px;margin:22px auto 15px;font-size:clamp(26px,4vw,38px);line-height:1.25;font-weight:850}
+.sc-final p{max-width:650px;margin:auto;color:#eaf2ff;font-size:15px;line-height:1.8}
+.sc-white-cta{width:auto;margin-top:27px;padding:17px 30px;background:#fff;color:var(--sc-dark)}
+.sc-white-cta:hover{background:#edf4ff;color:var(--sc-dark)}
+.sc-final small{display:block;margin-top:22px;color:#eaf2ff;font-size:12px;line-height:1.6}
+@media(max-width:800px){.sc-skills{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.sc-program{padding:55px 15px}.sc-skills{grid-template-columns:1fr}.sc-card{padding:23px}.sc-month{grid-template-columns:1fr;gap:15px;padding:23px}.sc-number{width:57px;height:57px;font-size:22px}.sc-month h4{font-size:20px}.sc-practical{margin:5px 0 10px}.sc-outcomes{padding:27px 22px}.sc-outcome-grid{grid-template-columns:1fr}.sc-price-card{padding:27px 21px}.sc-final{padding:40px 22px}.sc-info span{font-size:10px}}
