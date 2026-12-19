@@ -17,7 +17,7 @@
 - [ ] Confirm Rabat / Casablanca in-person delivery.
 - [ ] Review language architecture: root page uses client-side language switching; nested pages are older separate pages and should not be published without a canonical/brand migration decision.
 - [ ] Align sitemap URLs with canonical URLs and hreflang alternates.
-- [x] Update Course Offer price to 858 MAD and duration to two months.
+- [x] Add WebSite structured data for the canonical Salah Coach site name.\n- [x] Defer Course list markup until at least three distinct courses and a compliant ItemList exist.
 
 ## P2 — On-page SEO
 
