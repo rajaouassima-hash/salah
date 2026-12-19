@@ -189,3 +189,24 @@ h1,h2,h3{font-family:Manrope,"DM Sans",sans-serif;line-height:1.13;letter-spacin
 .reviews-section .feedback-form{margin:0 auto}
 @media(max-width:900px){.reviews-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.reviews-section{padding-top:62px;padding-bottom:62px}.reviews-proof-row{grid-template-columns:1fr}.reviews-proof+.reviews-proof{border-left:0;border-top:1px solid var(--line)}.reviews-proof{padding:13px}.reviews-proof strong{font-size:23px}.reviews-cards{grid-template-columns:1fr}.testimonial-card{min-height:0;padding:22px}.reviews-intro h2{font-size:31px}.reviews-section .review-invite{align-items:flex-start;flex-direction:column}}
+
+
+/* Refined client-experience cards — original Salah Coach styling */
+.reviews-section .reviews-intro{margin-bottom:30px}
+.reviews-section .reviews-proof-row{max-width:900px;border-radius:18px}
+.reviews-section .reviews-proof strong{font-size:29px}
+.reviews-section .reviews-cards{align-items:stretch;gap:20px}
+.reviews-section .testimonial-card{min-height:260px;padding:26px;border-radius:19px;border-color:#dce7f7;box-shadow:0 14px 38px rgba(24,57,105,.065)}
+.reviews-section .testimonial-featured{background:linear-gradient(145deg,#eaf2ff 0%,#fff 72%);border-color:#b8cef1}
+.reviews-section .testimonial-top{min-height:42px}
+.reviews-section .testimonial-avatar{width:42px;height:42px;display:grid;place-items:center;border-radius:50%;background:#eaf2ff;border:1px solid #cbdcf5;color:var(--blue);font:800 12px Manrope,sans-serif;letter-spacing:-.02em}
+.reviews-section .testimonial-featured .testimonial-avatar{background:var(--blue);border-color:var(--blue);color:#fff}
+.reviews-section .testimonial-category{font-size:9px;letter-spacing:.12em}
+.reviews-section .testimonial-card h3{font-size:18px;line-height:1.35;margin:18px 0 10px}
+.reviews-section .testimonial-card p{font-size:13px;line-height:1.8;color:#52627b}
+.reviews-section .testimonial-bottom{font-size:9px;letter-spacing:.02em}
+.reviews-section .case-disclaimer{max-width:760px;margin:24px auto 0;padding:14px 18px;border:1px solid #e0e9f7;border-radius:12px;background:#f8fbff;text-align:center}
+@media(max-width:560px){
+  .reviews-section .testimonial-card{min-height:0;padding:22px}
+  .reviews-section .reviews-proof strong{font-size:25px}
+}
