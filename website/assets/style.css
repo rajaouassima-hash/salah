@@ -97,3 +97,30 @@ h1,h2,h3{font-family:Manrope,"DM Sans",sans-serif;line-height:1.13;letter-spacin
 .form-trust span{color:#62748f;font-size:9px;font-weight:700}
 .form-trust span: first-letter{color:var(--blue)}
 @media(max-width:760px){.session-price strong{font-size:48px}.addon-choices{grid-template-columns:1fr}.form-trust{gap:9px}}
+
+/* Coach portrait */
+.coach-frame.has-photo{position:relative;justify-content:flex-end;background:#2b3442}
+.coach-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 18%}
+.coach-frame.has-photo:before{z-index:2;border-color:rgba(255,255,255,.28)}
+.coach-frame.has-photo:after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(16,42,86,0) 52%,rgba(16,42,86,.88) 100%)}
+.coach-frame.has-photo .coach-frame-bottom{z-index:3;color:#fff;border-top-color:rgba(255,255,255,.35)}
+.coach-frame.has-photo .coach-frame-bottom span:last-child{color:rgba(255,255,255,.78)}
+.coach-stamp{z-index:4}
+@media(max-width:760px){.coach-frame.has-photo{min-height:420px}}
+
+/* WhatsApp contact */
+[hidden]{display:none!important}
+.btn-whatsapp{background:#1fa855;border-color:#1fa855;box-shadow:0 9px 22px rgba(31,168,85,.22)}
+.btn-whatsapp:hover{background:#178a45;border-color:#178a45;box-shadow:0 14px 28px rgba(31,168,85,.28)}
+.btn-whatsapp svg{width:18px;height:18px;fill:currentColor;flex:0 0 auto}
+.wa-box{margin-top:22px;padding:18px;border:1px solid #cdeedb;border-radius:14px;background:#f2fbf5;display:flex;flex-direction:column;align-items:flex-start;gap:14px}
+.wa-box p{margin:0;font-size:12px;line-height:1.7;color:#405575}
+.wa-box b{display:block;margin-bottom:2px;color:var(--navy);font-size:14px}
+#enrollWhatsapp{margin-top:6px}
+.footer-links a.footer-wa{color:#178a45;font-weight:800}
+.wa-float{position:fixed;right:20px;bottom:20px;z-index:90;display:inline-flex;align-items:center;gap:10px;padding:13px 18px;border-radius:999px;background:#1fa855;color:#fff;font-size:13px;font-weight:800;box-shadow:0 12px 30px rgba(16,42,86,.25);transition:transform .2s,background .2s}
+.wa-float:hover{transform:translateY(-2px);background:#178a45}
+.wa-float svg{width:22px;height:22px;fill:currentColor;flex:0 0 auto}
+[dir=rtl] .wa-float{right:auto;left:20px}
+@media(max-width:480px){.wa-float{padding:14px}.wa-float span{display:none}}
+.btn .wa-label{font-size:13px;line-height:1.3;color:inherit;transform:none}
