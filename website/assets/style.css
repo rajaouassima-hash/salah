@@ -232,3 +232,50 @@ h1,h2,h3{font-family:Manrope,"DM Sans",sans-serif;line-height:1.13;letter-spacin
 .client-review-card summary:focus-visible{outline:3px solid #91b7f2;outline-offset:-3px}
 @media(max-width:900px){.client-review-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.client-review-grid{grid-template-columns:1fr}.client-review-card summary{min-height:0;padding:21px;gap:20px}.client-review-full{padding:0 21px 20px}}
+
+
+/* Testimonial carousel and reservation CTA — Salah Coach adaptation */
+.gbs-testimonials,.gbs-reservation{font-family:'DM Sans',sans-serif;box-sizing:border-box}
+.gbs-testimonials *,.gbs-reservation *{box-sizing:border-box}
+.gbs-testimonials{--gbs-blue:#2867d8;--gbs-border:#dce8fa;position:relative;width:100%;overflow:hidden;padding:88px 0 55px;background:radial-gradient(ellipse at 80% 5%,#edf4ff 0%,transparent 45%),linear-gradient(180deg,#fff,#f8fbff 65%,#fff)}
+.gbs-anchor{position:absolute;top:0}
+.gbs-dots{position:absolute;inset:0;pointer-events:none;opacity:.38;background-image:radial-gradient(#a8c8fa 1px,transparent 1px);background-size:30px 30px;mask-image:linear-gradient(to bottom,#000,transparent 65%)}
+.gbs-heading{position:relative;text-align:center;padding:0 20px;margin:0 auto 34px;max-width:850px}
+.gbs-tag{display:inline-flex;align-items:center;gap:8px;padding:7px 15px;border:1px solid var(--gbs-border);border-radius:30px;background:#fff;color:var(--gbs-blue);font-size:10px;font-weight:800;letter-spacing:1.1px}
+.gbs-tag span{color:#e5ad25;font-size:15px}
+.gbs-heading h2{margin:15px 0 7px;color:#172b4d;font:750 clamp(27px,3.5vw,40px)/1.2 Manrope,'DM Sans',sans-serif;letter-spacing:-1px}
+.gbs-heading h2 em{color:var(--gbs-blue);font-style:normal}
+.gbs-heading p{margin:0;color:#7b8ba4;font-size:12px;line-height:1.8;font-weight:500}
+.gbs-heading p span{color:var(--gbs-blue)}
+.gbs-carousel-wrapper{width:100%;overflow-x:auto;overflow-y:hidden;scrollbar-width:thin;scrollbar-color:#c8d9f3 transparent;position:relative;padding:0 max(22px,calc((100vw - 1180px)/2)) 12px}
+.gbs-track{display:flex;width:max-content;gap:15px;padding:0 2px 5px}
+.gbs-card{flex:0 0 290px;min-height:220px;border:1px solid #e5ebf4;border-radius:17px;background:#fff;box-shadow:0 5px 20px rgba(31,65,120,.055);overflow:hidden;transition:transform .2s,box-shadow .2s}
+.gbs-card:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(40,103,216,.11)}
+.gbs-card summary{height:100%;min-height:220px;padding:18px 20px 15px;display:flex;flex-direction:column;cursor:pointer;list-style:none}
+.gbs-card summary::-webkit-details-marker{display:none}
+.gbs-quote{color:#b8d2f7;font:700 38px/1 Georgia,serif;height:29px}
+.gbs-review{color:#52627b;font-size:12px;line-height:1.7;font-weight:550;margin:7px 0 15px;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.gbs-person{margin-top:auto;padding-top:12px;border-top:1px solid #edf1f7;display:flex;align-items:center;gap:10px}
+.gbs-avatar{flex:0 0 36px;width:36px;height:36px;display:grid;place-items:center;border-radius:50%;background:linear-gradient(135deg,#d9e9ff,#2867d8);color:#fff;font-size:12px;font-weight:800}
+.gbs-person strong{display:block;color:#263b5c;font-size:11px;font-weight:800}
+.gbs-person small{display:block;color:#7b8ba4;font-size:9px;margin-top:4px}
+.gbs-card[open]{border-color:#a9c7f4}
+.gbs-full{padding:0 20px 18px;border-top:1px solid #edf1f7}
+.gbs-full b{display:block;margin:14px 0 7px;color:var(--gbs-blue);font-size:9px;letter-spacing:.1em}
+.gbs-full p{margin:0;color:#52627b;font-size:11px;line-height:1.75}
+.gbs-disclaimer{position:relative;max-width:900px;margin:18px auto 0;padding:0 22px;color:#8190a6;text-align:center;font-size:10px;line-height:1.7}
+.gbs-feedback{max-width:900px;margin:30px auto 22px;padding:22px 24px;border:1px solid #dce8fa;border-radius:16px;background:#fff;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.gbs-feedback h3{margin:6px 0;color:#172b4d;font:750 19px Manrope,sans-serif}
+.gbs-feedback p{margin:0;color:#71819a;font-size:12px;line-height:1.6}
+.gbs-feedback .section-kicker{font-size:9px}
+.gbs-testimonials .feedback-form{position:relative;max-width:900px;margin:0 auto}
+.gbs-reservation{position:relative;width:100%;padding:65px 20px 70px;text-align:center;color:#fff;background:linear-gradient(115deg,#123f91 0%,#2867d8 55%,#4c91ef 100%);overflow:hidden}
+.gbs-reservation:before{content:"";position:absolute;inset:0;opacity:.13;background-image:radial-gradient(#fff 1px,transparent 1px);background-size:28px 28px}
+.gbs-reservation-inner{position:relative;z-index:1}
+.gbs-next-session{display:inline-block;border:1px solid rgba(255,255,255,.28);border-radius:30px;padding:7px 15px;background:rgba(255,255,255,.12);font-size:10px;font-weight:800;margin-bottom:14px}
+.gbs-next-session span{font-size:9px;margin-right:5px}
+.gbs-reservation h2{font:750 clamp(25px,3.4vw,35px)/1.25 Manrope,sans-serif;margin:0 0 10px;color:#fff}
+.gbs-reservation p{font-size:13px;line-height:1.7;color:rgba(255,255,255,.87);margin:0 auto 23px}
+.gbs-reserve-btn{display:inline-flex;justify-content:center;align-items:center;padding:14px 25px;border-radius:40px;background:#fff;color:#1859b6;font-size:12px;font-weight:800;text-decoration:none;box-shadow:0 6px 20px rgba(0,0,0,.12);transition:transform .2s}
+.gbs-reserve-btn:hover{transform:translateY(-3px)}
+@media(max-width:600px){.gbs-testimonials{padding:62px 0 42px}.gbs-heading h2{font-size:27px}.gbs-heading p{font-size:11px}.gbs-card{flex-basis:275px}.gbs-feedback{margin:25px 18px 20px;padding:19px;align-items:flex-start;flex-direction:column}.gbs-feedback .btn{width:100%;justify-content:center}.gbs-reservation{padding:52px 18px 58px}}
