@@ -24,8 +24,8 @@
 - [x] Set homepage primary intent to formation marketing digital au Maroc.
 - [x] Update title, meta description, Open Graph metadata and Course structured data for the confirmed Salah Coach offer.
 - [ ] Ensure one descriptive H1 and logical heading hierarchy per language.
-- [ ] Add descriptive alt text to meaningful images.
-- [ ] Replace irrelevant or unlicensed external images.
+- [x] Add descriptive alt text to meaningful images.
+- [x] Replace irrelevant or unlicensed external images.
 - [ ] Add contextual internal links between course and coaching pages.
 - [ ] Review FAQ content for accuracy and usefulness.
 
@@ -44,3 +44,13 @@
 - [ ] Connect or inspect GA4.
 - [ ] Track form submissions, WhatsApp clicks and confirmed enrolments.
 - [ ] Establish a baseline before setting traffic or conversion targets.
+
+## Done on 2026-12-19
+
+- [x] French copy now has one source: the HTML. The script no longer rewrites French on load (it used to replace the H1 and 11 other texts and strip the ↗ icons).
+- [x] Structured data: WebSite + EducationalOrganization (phone, Rabat, 858 MAD offer) + Person (Salah Habchi) + FAQPage, all from visible content.
+- [x] Replaced the two hot-linked third-party training photos (one returned 403) with local decorative visuals.
+- [x] Added `llms.txt`, a sitemap `lastmod` and the coach photo as a sitemap image.
+- [x] Added `noindex, nofollow` to the FocusOS app served at `/focusos`.
+- [ ] Move to a custom domain, then update canonical, `og:url`, sitemap, robots and JSON-LD URLs together.
+- [ ] Submit the sitemap in Google Search Console and request indexing of `/`.
