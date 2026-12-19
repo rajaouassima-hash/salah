@@ -210,3 +210,25 @@ h1,h2,h3{font-family:Manrope,"DM Sans",sans-serif;line-height:1.13;letter-spacin
   .reviews-section .testimonial-card{min-height:0;padding:22px}
   .reviews-section .reviews-proof strong{font-size:25px}
 }
+
+
+/* Client experience cards — testimonial-style layout with expandable details */
+.client-review-grid{grid-template-columns:repeat(3,minmax(0,1fr));align-items:start;gap:18px}
+.client-review-card{display:block;overflow:hidden;border:1px solid #e1e9f5;border-radius:17px;background:#fff;box-shadow:0 10px 30px rgba(25,55,100,.055);transition:transform .2s,box-shadow .2s}
+.client-review-card:hover{transform:translateY(-3px);box-shadow:0 16px 34px rgba(25,55,100,.10)}
+.client-review-card[open]{border-color:#b9cff4}
+.client-review-card summary{display:flex;min-height:205px;flex-direction:column;justify-content:space-between;gap:24px;padding:23px;cursor:pointer;list-style:none}
+.client-review-card summary::-webkit-details-marker{display:none}
+.client-review-excerpt{font-size:14px;line-height:1.85;font-weight:550;color:#34445d}
+.client-review-person{display:flex;align-items:center;gap:12px;padding-top:15px;border-top:1px solid #edf1f7}
+.client-review-avatar{width:39px;height:39px;flex:0 0 39px;display:grid;place-items:center;border-radius:50%;background:#edf4ff;color:var(--blue);font:800 12px Manrope,sans-serif}
+.client-review-person strong{display:block;font:750 12px Manrope,sans-serif;color:var(--navy)}
+.client-review-person small{display:block;margin-top:5px;font-size:9px;color:#71819a}
+.client-review-full{padding:0 23px 22px;border-top:1px solid #edf1f7}
+.client-review-full .testimonial-category{display:block;margin:17px 0 10px}
+.client-review-full p{margin:0 0 9px;font-size:12px;line-height:1.8;color:#52627b}
+.client-review-full p:last-child{margin-bottom:0}
+.client-review-full strong{color:var(--navy)}
+.client-review-card summary:focus-visible{outline:3px solid #91b7f2;outline-offset:-3px}
+@media(max-width:900px){.client-review-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.client-review-grid{grid-template-columns:1fr}.client-review-card summary{min-height:0;padding:21px;gap:20px}.client-review-full{padding:0 21px 20px}}
