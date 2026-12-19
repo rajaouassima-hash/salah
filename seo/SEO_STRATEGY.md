@@ -2,7 +2,7 @@
 
 ## Strategic positioning
 
-Position the programme as practical business and marketing training for people who want to build, launch or grow a project in Morocco.
+Position Salah Coach as a practical **formation marketing digital au Maroc** programme for people who want to build, launch or grow a project. The confirmed group offer is 429 DH/month for two months (858 DH total).
 
 Core method:
 
@@ -20,11 +20,11 @@ Avoid presenting Salah Coach as a generic catalogue of unrelated tools.
 
 These are strategic hypotheses. Validate them against actual enrolment and Search Console data.
 
-## Page architecture recommendation
+## Primary page and keyword assignment\n\nThe active root landing page is the commercial conversion page and should own the primary query intent **formation marketing digital au Maroc**. Use Meta Ads, e-commerce, acquisition and applied AI as supporting topics on this page. Do not create multiple near-duplicate landing pages until each has a distinct syllabus, intent and conversion purpose.\n\n## Page architecture recommendation
 
 | URL | Primary intent | Recommendation |
 |---|---|---|
-| /fr/ | Formation marketing digital au Maroc | Primary French commercial landing page |
+| / | Formation marketing digital au Maroc | Active French-first commercial landing page; canonical root URL |
 | /ar/ | تكوين التسويق الرقمي في المغرب | Arabic-language equivalent, professionally localized |
 | /en/ | Digital marketing training in Morocco | English-language equivalent if English leads are commercially relevant |
 | /formation-meta-ads-maroc/ | Formation Meta Ads Maroc | Build only if a distinct syllabus, outcomes, format and CTA can be provided |
