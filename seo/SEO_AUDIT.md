@@ -32,7 +32,7 @@ A code change was prepared on branch `seo/fix-public-routes-and-seo-baseline` to
 
 - The connected repository is a Vite + React project with a separate static website in `website/`.
 - `website/fr/index.html`, `website/ar/index.html` and `website/en/index.html` contain language-specific page metadata and alternate hreflang links.
-- The French page includes Course JSON-LD with a total listed price of 858 MAD and a two-month duration.
+- The older nested French page includes Course JSON-LD, but it belongs to the legacy Club Business page and is excluded from the active production output on the SEO branch. The active root Salah Coach page uses WebSite structured data for the site name.
 - `website/robots.txt` exists and references the root sitemap URL.
 - `website/sitemap.xml` originally listed `/fr/`, `/ar/` and `/en/`; the SEO branch now limits it to the active canonical root page because those legacy routes use a different brand.
 - The Vite build previously copied the website to `dist/website/`, while only copying its assets and homepage to the output root. The SEO branch now copies root SEO files and assets while excluding legacy locale directories.
