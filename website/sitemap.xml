@@ -1,25 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://salah-steel.vercel.app/fr/</loc>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://salah-steel.vercel.app/fr/"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://salah-steel.vercel.app/ar/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://salah-steel.vercel.app/en/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://salah-steel.vercel.app/fr/"/>
-  </url>
-  <url>
-    <loc>https://salah-steel.vercel.app/ar/</loc>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://salah-steel.vercel.app/fr/"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://salah-steel.vercel.app/ar/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://salah-steel.vercel.app/en/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://salah-steel.vercel.app/fr/"/>
-  </url>
-  <url>
-    <loc>https://salah-steel.vercel.app/en/</loc>
-    <xhtml:link rel="alternate" hreflang="fr-MA" href="https://salah-steel.vercel.app/fr/"/>
-    <xhtml:link rel="alternate" hreflang="ar-MA" href="https://salah-steel.vercel.app/ar/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://salah-steel.vercel.app/en/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://salah-steel.vercel.app/fr/"/>
+    <loc>https://salah-steel.vercel.app/</loc>
   </url>
 </urlset>
