@@ -160,3 +160,32 @@ h1,h2,h3{font-family:Manrope,"DM Sans",sans-serif;line-height:1.13;letter-spacin
 .case-disclaimer{font-size:10px;color:var(--muted);line-height:1.7;margin:0 0 28px}
 @media(max-width:900px){.case-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.case-grid{grid-template-columns:1fr}.case-card{min-height:0;padding:21px}}
+
+
+/* Testimonial section — Growth By She-inspired hierarchy, Salah Coach identity */
+.reviews-section{padding-top:88px;padding-bottom:88px;background:linear-gradient(180deg,#f6f9ff 0%,#fff 55%)}
+.reviews-intro{max-width:720px;margin:0 auto 34px;text-align:center}
+.reviews-intro .section-kicker{margin-bottom:12px}
+.reviews-intro h2{font:750 clamp(30px,4vw,44px)/1.15 Manrope,sans-serif;color:var(--navy);letter-spacing:-.035em}
+.reviews-intro h2 em{color:var(--blue);font-style:normal}
+.reviews-intro p{max-width:590px;margin:15px auto 0;color:var(--muted);font-size:13px;line-height:1.8}
+.reviews-proof-row{display:grid;grid-template-columns:repeat(3,1fr);max-width:850px;margin:0 auto 34px;border:1px solid var(--line);border-radius:15px;background:#fff;box-shadow:0 10px 30px rgba(30,67,125,.05);overflow:hidden}
+.reviews-proof{padding:19px 22px;text-align:center;display:flex;flex-direction:column;gap:5px}
+.reviews-proof+.reviews-proof{border-left:1px solid var(--line)}
+.reviews-proof strong{font:800 26px Manrope,sans-serif;color:var(--blue)}
+.reviews-proof span{font-size:10px;color:var(--muted);line-height:1.5}
+.reviews-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px}
+.testimonial-card{position:relative;display:flex;flex-direction:column;min-height:245px;padding:24px;border:1px solid #e0e9f7;border-radius:17px;background:#fff;box-shadow:0 12px 32px rgba(24,57,105,.055);transition:transform .2s,box-shadow .2s}
+.testimonial-card:hover{transform:translateY(-4px);box-shadow:0 18px 38px rgba(24,57,105,.10)}
+.testimonial-featured{border-color:#b9cff4;background:linear-gradient(145deg,#fff 55%,#f0f5ff)}
+.testimonial-top{display:flex;justify-content:space-between;align-items:center}
+.testimonial-category{font-size:9px;font-weight:800;letter-spacing:.09em;color:var(--blue)}
+.testimonial-quote-mark{font:700 42px/1 Georgia,serif;color:#d5e3fb}
+.testimonial-card h3{margin:15px 0 8px;font:700 17px Manrope,sans-serif;color:var(--navy)}
+.testimonial-card p{font-size:12px;line-height:1.8;color:#52627b;margin-bottom:20px}
+.testimonial-bottom{margin-top:auto;padding-top:13px;border-top:1px solid #edf1f7;display:flex;justify-content:space-between;gap:10px;color:#7a8ba5;font-size:9px;font-weight:700}
+.reviews-section .case-disclaimer{max-width:850px;margin:19px auto 0;text-align:center}
+.reviews-section .review-invite{max-width:850px;margin:35px auto 28px;padding:25px 0;border-top:1px solid var(--line)}
+.reviews-section .feedback-form{margin:0 auto}
+@media(max-width:900px){.reviews-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.reviews-section{padding-top:62px;padding-bottom:62px}.reviews-proof-row{grid-template-columns:1fr}.reviews-proof+.reviews-proof{border-left:0;border-top:1px solid var(--line)}.reviews-proof{padding:13px}.reviews-proof strong{font-size:23px}.reviews-cards{grid-template-columns:1fr}.testimonial-card{min-height:0;padding:22px}.reviews-intro h2{font-size:31px}.reviews-section .review-invite{align-items:flex-start;flex-direction:column}}
