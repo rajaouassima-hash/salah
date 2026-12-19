@@ -279,3 +279,8 @@ h1,h2,h3{font-family:Manrope,"DM Sans",sans-serif;line-height:1.13;letter-spacin
 .gbs-reserve-btn{display:inline-flex;justify-content:center;align-items:center;padding:14px 25px;border-radius:40px;background:#fff;color:#1859b6;font-size:12px;font-weight:800;text-decoration:none;box-shadow:0 6px 20px rgba(0,0,0,.12);transition:transform .2s}
 .gbs-reserve-btn:hover{transform:translateY(-3px)}
 @media(max-width:600px){.gbs-testimonials{padding:62px 0 42px}.gbs-heading h2{font-size:27px}.gbs-heading p{font-size:11px}.gbs-card{flex-basis:275px}.gbs-feedback{margin:25px 18px 20px;padding:19px;align-items:flex-start;flex-direction:column}.gbs-feedback .btn{width:100%;justify-content:center}.gbs-reservation{padding:52px 18px 58px}}
+
+
+/* Five-star rating shown on client testimonial cards */
+.gbs-rating{display:block;margin:0 0 7px;color:#e5ad25;font-size:13px;line-height:1;letter-spacing:2px}
+.gbs-card summary .gbs-rating{flex:0 0 auto}
