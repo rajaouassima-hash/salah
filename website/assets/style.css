@@ -210,3 +210,287 @@ h1,h2,h3{font-family:Manrope,"DM Sans",sans-serif;line-height:1.13;letter-spacin
 .brand-mark{display:flex;align-items:center;justify-content:center}
 .hero h1{font-size:clamp(34px,3.7vw,50px)}
 .brand-mark{direction:ltr}
+/* Refined hero typography: blue, balanced and readable */
+.hero h1{font-size:clamp(30px,3.2vw,40px);font-weight:650;line-height:1.22;letter-spacing:-.55px;color:var(--blue);margin:18px 0 14px;max-width:650px}
+.hero-session{display:flex;align-items:center;gap:9px;margin-top:16px;color:var(--blue);font-size:14px;font-weight:600;line-height:1.5}
+.hero-session svg{width:18px;height:18px;flex:0 0 18px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:480px){.hero h1{font-size:30px;line-height:1.25}.hero-session{font-size:13px}}
+
+
+/* Real experience summaries — no fabricated direct quotes */
+.case-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:28px 0 14px}
+.case-card{padding:24px;border:1px solid var(--line);border-radius:16px;background:#fff;box-shadow:0 9px 26px rgba(30,67,125,.045);display:flex;flex-direction:column;align-items:flex-start;min-height:220px}
+.case-type{display:inline-flex;padding:6px 9px;border-radius:999px;background:var(--sky);color:var(--blue);font-size:9px;font-weight:800;letter-spacing:.08em}
+.case-card h3{font:700 17px Manrope,sans-serif;color:var(--navy);margin:17px 0 9px}
+.case-card p{font-size:12px;line-height:1.8;color:var(--ink);margin-bottom:14px}
+.case-card small{font-size:10px;line-height:1.6;color:var(--muted);margin-top:auto}
+.case-disclaimer{font-size:10px;color:var(--muted);line-height:1.7;margin:0 0 28px}
+@media(max-width:900px){.case-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.case-grid{grid-template-columns:1fr}.case-card{min-height:0;padding:21px}}
+
+
+/* Testimonial section — Growth By She-inspired hierarchy, Salah Coach identity */
+.reviews-section{padding-top:88px;padding-bottom:88px;background:linear-gradient(180deg,#f6f9ff 0%,#fff 55%)}
+.reviews-intro{max-width:720px;margin:0 auto 34px;text-align:center}
+.reviews-intro .section-kicker{margin-bottom:12px}
+.reviews-intro h2{font:750 clamp(30px,4vw,44px)/1.15 Manrope,sans-serif;color:var(--navy);letter-spacing:-.035em}
+.reviews-intro h2 em{color:var(--blue);font-style:normal}
+.reviews-intro p{max-width:590px;margin:15px auto 0;color:var(--muted);font-size:13px;line-height:1.8}
+.reviews-proof-row{display:grid;grid-template-columns:repeat(3,1fr);max-width:850px;margin:0 auto 34px;border:1px solid var(--line);border-radius:15px;background:#fff;box-shadow:0 10px 30px rgba(30,67,125,.05);overflow:hidden}
+.reviews-proof{padding:19px 22px;text-align:center;display:flex;flex-direction:column;gap:5px}
+.reviews-proof+.reviews-proof{border-left:1px solid var(--line)}
+.reviews-proof strong{font:800 26px Manrope,sans-serif;color:var(--blue)}
+.reviews-proof span{font-size:10px;color:var(--muted);line-height:1.5}
+.reviews-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px}
+.testimonial-card{position:relative;display:flex;flex-direction:column;min-height:245px;padding:24px;border:1px solid #e0e9f7;border-radius:17px;background:#fff;box-shadow:0 12px 32px rgba(24,57,105,.055);transition:transform .2s,box-shadow .2s}
+.testimonial-card:hover{transform:translateY(-4px);box-shadow:0 18px 38px rgba(24,57,105,.10)}
+.testimonial-featured{border-color:#b9cff4;background:linear-gradient(145deg,#fff 55%,#f0f5ff)}
+.testimonial-top{display:flex;justify-content:space-between;align-items:center}
+.testimonial-category{font-size:9px;font-weight:800;letter-spacing:.09em;color:var(--blue)}
+.testimonial-quote-mark{font:700 42px/1 Georgia,serif;color:#d5e3fb}
+.testimonial-card h3{margin:15px 0 8px;font:700 17px Manrope,sans-serif;color:var(--navy)}
+.testimonial-card p{font-size:12px;line-height:1.8;color:#52627b;margin-bottom:20px}
+.testimonial-bottom{margin-top:auto;padding-top:13px;border-top:1px solid #edf1f7;display:flex;justify-content:space-between;gap:10px;color:#7a8ba5;font-size:9px;font-weight:700}
+.reviews-section .case-disclaimer{max-width:850px;margin:19px auto 0;text-align:center}
+.reviews-section .review-invite{max-width:850px;margin:35px auto 28px;padding:25px 0;border-top:1px solid var(--line)}
+.reviews-section .feedback-form{margin:0 auto}
+@media(max-width:900px){.reviews-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.reviews-section{padding-top:62px;padding-bottom:62px}.reviews-proof-row{grid-template-columns:1fr}.reviews-proof+.reviews-proof{border-left:0;border-top:1px solid var(--line)}.reviews-proof{padding:13px}.reviews-proof strong{font-size:23px}.reviews-cards{grid-template-columns:1fr}.testimonial-card{min-height:0;padding:22px}.reviews-intro h2{font-size:31px}.reviews-section .review-invite{align-items:flex-start;flex-direction:column}}
+
+
+/* Refined client-experience cards — original Salah Coach styling */
+.reviews-section .reviews-intro{margin-bottom:30px}
+.reviews-section .reviews-proof-row{max-width:900px;border-radius:18px}
+.reviews-section .reviews-proof strong{font-size:29px}
+.reviews-section .reviews-cards{align-items:stretch;gap:20px}
+.reviews-section .testimonial-card{min-height:260px;padding:26px;border-radius:19px;border-color:#dce7f7;box-shadow:0 14px 38px rgba(24,57,105,.065)}
+.reviews-section .testimonial-featured{background:linear-gradient(145deg,#eaf2ff 0%,#fff 72%);border-color:#b8cef1}
+.reviews-section .testimonial-top{min-height:42px}
+.reviews-section .testimonial-avatar{width:42px;height:42px;display:grid;place-items:center;border-radius:50%;background:#eaf2ff;border:1px solid #cbdcf5;color:var(--blue);font:800 12px Manrope,sans-serif;letter-spacing:-.02em}
+.reviews-section .testimonial-featured .testimonial-avatar{background:var(--blue);border-color:var(--blue);color:#fff}
+.reviews-section .testimonial-category{font-size:9px;letter-spacing:.12em}
+.reviews-section .testimonial-card h3{font-size:18px;line-height:1.35;margin:18px 0 10px}
+.reviews-section .testimonial-card p{font-size:13px;line-height:1.8;color:#52627b}
+.reviews-section .testimonial-bottom{font-size:9px;letter-spacing:.02em}
+.reviews-section .case-disclaimer{max-width:760px;margin:24px auto 0;padding:14px 18px;border:1px solid #e0e9f7;border-radius:12px;background:#f8fbff;text-align:center}
+@media(max-width:560px){
+  .reviews-section .testimonial-card{min-height:0;padding:22px}
+  .reviews-section .reviews-proof strong{font-size:25px}
+}
+
+
+/* Client experience cards — testimonial-style layout with expandable details */
+.client-review-grid{grid-template-columns:repeat(3,minmax(0,1fr));align-items:start;gap:18px}
+.client-review-card{display:block;overflow:hidden;border:1px solid #e1e9f5;border-radius:17px;background:#fff;box-shadow:0 10px 30px rgba(25,55,100,.055);transition:transform .2s,box-shadow .2s}
+.client-review-card:hover{transform:translateY(-3px);box-shadow:0 16px 34px rgba(25,55,100,.10)}
+.client-review-card[open]{border-color:#b9cff4}
+.client-review-card summary{display:flex;min-height:205px;flex-direction:column;justify-content:space-between;gap:24px;padding:23px;cursor:pointer;list-style:none}
+.client-review-card summary::-webkit-details-marker{display:none}
+.client-review-excerpt{font-size:14px;line-height:1.85;font-weight:550;color:#34445d}
+.client-review-person{display:flex;align-items:center;gap:12px;padding-top:15px;border-top:1px solid #edf1f7}
+.client-review-avatar{width:39px;height:39px;flex:0 0 39px;display:grid;place-items:center;border-radius:50%;background:#edf4ff;color:var(--blue);font:800 12px Manrope,sans-serif}
+.client-review-person strong{display:block;font:750 12px Manrope,sans-serif;color:var(--navy)}
+.client-review-person small{display:block;margin-top:5px;font-size:9px;color:#71819a}
+.client-review-full{padding:0 23px 22px;border-top:1px solid #edf1f7}
+.client-review-full .testimonial-category{display:block;margin:17px 0 10px}
+.client-review-full p{margin:0 0 9px;font-size:12px;line-height:1.8;color:#52627b}
+.client-review-full p:last-child{margin-bottom:0}
+.client-review-full strong{color:var(--navy)}
+.client-review-card summary:focus-visible{outline:3px solid #91b7f2;outline-offset:-3px}
+@media(max-width:900px){.client-review-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.client-review-grid{grid-template-columns:1fr}.client-review-card summary{min-height:0;padding:21px;gap:20px}.client-review-full{padding:0 21px 20px}}
+
+
+/* Testimonial carousel and reservation CTA — Salah Coach adaptation */
+.gbs-testimonials,.gbs-reservation{font-family:'DM Sans',sans-serif;box-sizing:border-box}
+.gbs-testimonials *,.gbs-reservation *{box-sizing:border-box}
+.gbs-testimonials{--gbs-blue:#2867d8;--gbs-border:#dce8fa;position:relative;width:100%;overflow:hidden;padding:88px 0 55px;background:radial-gradient(ellipse at 80% 5%,#edf4ff 0%,transparent 45%),linear-gradient(180deg,#fff,#f8fbff 65%,#fff)}
+.gbs-anchor{position:absolute;top:0}
+.gbs-dots{position:absolute;inset:0;pointer-events:none;opacity:.38;background-image:radial-gradient(#a8c8fa 1px,transparent 1px);background-size:30px 30px;mask-image:linear-gradient(to bottom,#000,transparent 65%)}
+.gbs-heading{position:relative;text-align:center;padding:0 20px;margin:0 auto 34px;max-width:850px}
+.gbs-tag{display:inline-flex;align-items:center;gap:8px;padding:7px 15px;border:1px solid var(--gbs-border);border-radius:30px;background:#fff;color:var(--gbs-blue);font-size:10px;font-weight:800;letter-spacing:1.1px}
+.gbs-tag span{color:#e5ad25;font-size:15px}
+.gbs-heading h2{margin:15px 0 7px;color:#172b4d;font:750 clamp(27px,3.5vw,40px)/1.2 Manrope,'DM Sans',sans-serif;letter-spacing:-1px}
+.gbs-heading h2 em{color:var(--gbs-blue);font-style:normal}
+.gbs-heading p{margin:0;color:#7b8ba4;font-size:12px;line-height:1.8;font-weight:500}
+.gbs-heading p span{color:var(--gbs-blue)}
+.gbs-carousel-wrapper{width:100%;overflow-x:auto;overflow-y:hidden;scrollbar-width:thin;scrollbar-color:#c8d9f3 transparent;position:relative;padding:0 max(22px,calc((100vw - 1180px)/2)) 12px}
+.gbs-track{display:flex;width:max-content;gap:15px;padding:0 2px 5px}
+.gbs-card{flex:0 0 290px;min-height:220px;border:1px solid #e5ebf4;border-radius:17px;background:#fff;box-shadow:0 5px 20px rgba(31,65,120,.055);overflow:hidden;transition:transform .2s,box-shadow .2s}
+.gbs-card:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(40,103,216,.11)}
+.gbs-card summary{height:100%;min-height:220px;padding:18px 20px 15px;display:flex;flex-direction:column;cursor:pointer;list-style:none}
+.gbs-card summary::-webkit-details-marker{display:none}
+.gbs-quote{color:#b8d2f7;font:700 38px/1 Georgia,serif;height:29px}
+.gbs-review{color:#52627b;font-size:12px;line-height:1.7;font-weight:550;margin:7px 0 15px;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.gbs-person{margin-top:auto;padding-top:12px;border-top:1px solid #edf1f7;display:flex;align-items:center;gap:10px}
+.gbs-avatar{flex:0 0 36px;width:36px;height:36px;display:grid;place-items:center;border-radius:50%;background:linear-gradient(135deg,#d9e9ff,#2867d8);color:#fff;font-size:12px;font-weight:800}
+.gbs-person strong{display:block;color:#263b5c;font-size:11px;font-weight:800}
+.gbs-person small{display:block;color:#7b8ba4;font-size:9px;margin-top:4px}
+.gbs-card[open]{border-color:#a9c7f4}
+.gbs-full{padding:0 20px 18px;border-top:1px solid #edf1f7}
+.gbs-full b{display:block;margin:14px 0 7px;color:var(--gbs-blue);font-size:9px;letter-spacing:.1em}
+.gbs-full p{margin:0;color:#52627b;font-size:11px;line-height:1.75}
+.gbs-disclaimer{position:relative;max-width:900px;margin:18px auto 0;padding:0 22px;color:#8190a6;text-align:center;font-size:10px;line-height:1.7}
+.gbs-feedback{max-width:900px;margin:30px auto 22px;padding:22px 24px;border:1px solid #dce8fa;border-radius:16px;background:#fff;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.gbs-feedback h3{margin:6px 0;color:#172b4d;font:750 19px Manrope,sans-serif}
+.gbs-feedback p{margin:0;color:#71819a;font-size:12px;line-height:1.6}
+.gbs-feedback .section-kicker{font-size:9px}
+.gbs-testimonials .feedback-form{position:relative;max-width:900px;margin:0 auto}
+.gbs-reservation{position:relative;width:100%;padding:65px 20px 70px;text-align:center;color:#fff;background:linear-gradient(115deg,#123f91 0%,#2867d8 55%,#4c91ef 100%);overflow:hidden}
+.gbs-reservation:before{content:"";position:absolute;inset:0;opacity:.13;background-image:radial-gradient(#fff 1px,transparent 1px);background-size:28px 28px}
+.gbs-reservation-inner{position:relative;z-index:1}
+.gbs-next-session{display:inline-block;border:1px solid rgba(255,255,255,.28);border-radius:30px;padding:7px 15px;background:rgba(255,255,255,.12);font-size:10px;font-weight:800;margin-bottom:14px}
+.gbs-next-session span{font-size:9px;margin-right:5px}
+.gbs-reservation h2{font:750 clamp(25px,3.4vw,35px)/1.25 Manrope,sans-serif;margin:0 0 10px;color:#fff}
+.gbs-reservation p{font-size:13px;line-height:1.7;color:rgba(255,255,255,.87);margin:0 auto 23px}
+.gbs-reserve-btn{display:inline-flex;justify-content:center;align-items:center;padding:14px 25px;border-radius:40px;background:#fff;color:#1859b6;font-size:12px;font-weight:800;text-decoration:none;box-shadow:0 6px 20px rgba(0,0,0,.12);transition:transform .2s}
+.gbs-reserve-btn:hover{transform:translateY(-3px)}
+@media(max-width:600px){.gbs-testimonials{padding:62px 0 42px}.gbs-heading h2{font-size:27px}.gbs-heading p{font-size:11px}.gbs-card{flex-basis:275px}.gbs-feedback{margin:25px 18px 20px;padding:19px;align-items:flex-start;flex-direction:column}.gbs-feedback .btn{width:100%;justify-content:center}.gbs-reservation{padding:52px 18px 58px}}
+
+
+/* Five-star rating shown on client testimonial cards */
+.gbs-rating{display:block;margin:0 0 7px;color:#e5ad25;font-size:13px;line-height:1;letter-spacing:2px}
+.gbs-card summary .gbs-rating{flex:0 0 auto}
+
+
+/* Three-month skills curriculum — Salah Coach blue/white visual identity */
+.skills-section{padding-top:78px;padding-bottom:82px}
+.skills-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;margin-top:30px}
+.skill-card{display:flex;gap:15px;align-items:flex-start;min-height:150px;padding:23px;border:1px solid #dce7f7;border-radius:15px;background:#fff;box-shadow:0 9px 25px rgba(30,67,125,.045);transition:transform .2s,border-color .2s,box-shadow .2s}
+.skill-card:hover{transform:translateY(-3px);border-color:#b6cdf1;box-shadow:0 14px 30px rgba(30,67,125,.08)}
+.skill-card>span{display:grid;place-items:center;flex:0 0 34px;width:34px;height:34px;border-radius:10px;background:#edf4ff;color:var(--blue);font:800 11px Manrope,sans-serif}
+.skill-card h3{margin:2px 0 8px;color:var(--navy);font:750 16px Manrope,sans-serif;letter-spacing:-.3px}
+.skill-card p{margin:0;color:var(--muted);font-size:12px;line-height:1.75}
+.roadmap-section{background:#f4f7fc;padding-top:82px;padding-bottom:82px}
+.roadmap-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:30px}
+.roadmap-card{padding:25px;border:1px solid #dce7f7;border-radius:16px;background:#fff;box-shadow:0 9px 25px rgba(30,67,125,.045)}
+.roadmap-card-featured{border-color:#a9c5f0;background:linear-gradient(155deg,#edf4ff 0%,#fff 68%)}
+.roadmap-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:23px}
+.roadmap-top span{color:var(--blue);font-size:10px;font-weight:800;letter-spacing:.13em}
+.roadmap-top b{display:grid;place-items:center;width:35px;height:35px;border-radius:50%;background:#edf4ff;color:var(--blue);font:800 12px Manrope,sans-serif}
+.roadmap-card h3{margin:0 0 12px;color:var(--navy);font:750 19px/1.35 Manrope,sans-serif}
+.roadmap-card p,.roadmap-card li{color:#60718b;font-size:12px;line-height:1.8}
+.roadmap-card ul{display:grid;gap:7px;margin:16px 0 0;padding-left:17px}
+.outcomes-panel{display:grid;grid-template-columns:.9fr 1.1fr;gap:28px;margin-top:22px;padding:27px;border:1px solid #dce7f7;border-radius:16px;background:#fff}
+.outcomes-panel h3{margin:10px 0 0;color:var(--navy);font:750 19px/1.45 Manrope,sans-serif}
+.outcomes-panel ul{display:grid;grid-template-columns:1fr 1fr;gap:10px 22px;margin:0;padding-left:18px}
+.outcomes-panel li{color:#52627b;font-size:12px;line-height:1.7}
+.roadmap-promise{max-width:820px;margin:30px auto 10px;text-align:center;color:var(--navy);font:750 clamp(19px,2.4vw,25px)/1.5 Manrope,sans-serif}
+.roadmap-tagline{margin:0;text-align:center;color:var(--blue);font-size:13px;font-weight:800;letter-spacing:.01em}
+@media(max-width:900px){.skills-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.roadmap-grid{grid-template-columns:1fr}.roadmap-card{padding:23px}}
+@media(max-width:600px){.skills-section,.roadmap-section{padding-top:60px;padding-bottom:60px}.skills-grid{grid-template-columns:1fr;gap:11px}.skill-card{min-height:0;padding:19px}.outcomes-panel{grid-template-columns:1fr;padding:21px;gap:17px}.outcomes-panel ul{grid-template-columns:1fr}.roadmap-promise{font-size:19px}}
+
+
+/* Salah Coach — practical three-month programme */
+.gbs-program{--blue:#1769e8;--blue-dark:#104bb5;--blue-light:#eaf2ff;--text:#172b4d;--muted:#66758b;padding:85px 20px;background:#f7faff;color:var(--text);font-family:inherit;overflow:hidden}
+.gbs-container{max-width:1120px;margin:auto}
+.gbs-heading{max-width:780px;text-align:center;margin:0 auto 75px}
+.gbs-label{display:inline-block;color:var(--blue);background:#e7f0ff;padding:9px 16px;border-radius:30px;font-size:12px;font-weight:800;letter-spacing:1.2px}
+.gbs-heading h2{font-size:clamp(34px,5vw,54px);line-height:1.15;margin:23px 0 18px;font-weight:800;letter-spacing:-1.5px}
+.gbs-heading h2 span{color:var(--blue)}
+.gbs-heading>p,.gbs-subtitle>p{color:var(--muted);font-size:16px;line-height:1.8}
+.gbs-duration{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin-top:28px}
+.gbs-duration span{background:#fff;border:1px solid #d9e6fa;border-radius:30px;padding:12px 17px;color:var(--blue-dark);font-size:12px;font-weight:800}
+.gbs-subtitle{text-align:center;margin:0 auto 35px}
+.gbs-subtitle h3{font-size:clamp(25px,3vw,35px);margin:15px 0 10px;font-weight:800}
+.gbs-skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.gbs-skill{background:#fff;padding:27px;border:1px solid #e5edfa;border-radius:19px;transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease}
+.gbs-skill:hover{transform:translateY(-5px);border-color:#a9caff;box-shadow:0 12px 35px rgba(23,105,232,.09)}
+.gbs-icon{width:49px;height:49px;display:grid;place-items:center;background:var(--blue-light);border-radius:14px;font-size:23px;margin-bottom:18px}
+.gbs-skill h4{font-size:17px;margin:0 0 10px;font-weight:800}
+.gbs-skill p{color:var(--muted);font-size:14px;line-height:1.75;margin:0}
+.gbs-roadmap-title{margin-top:100px;margin-bottom:45px}
+.gbs-roadmap{display:grid;gap:20px;max-width:900px;margin:auto}
+.gbs-month{display:grid;grid-template-columns:95px 1fr;gap:24px;padding:30px;background:#fff;border:1px solid #e1eafa;border-radius:22px;box-shadow:0 8px 25px rgba(22,61,115,.035)}
+.gbs-month-featured{border:2px solid var(--blue);background:linear-gradient(120deg,#f0f6ff,#fff)}
+.gbs-month-number{width:75px;height:75px;display:grid;place-items:center;border-radius:20px;background:var(--blue-light);color:var(--blue);font-size:27px;font-weight:900}
+.gbs-month-tag{display:inline-block;color:var(--blue);font-size:11px;font-weight:900;letter-spacing:1px;margin:4px 0 10px}
+.gbs-month-content h4{font-size:23px;margin:0 0 12px;font-weight:800}
+.gbs-month-content p,.gbs-month-content li{color:var(--muted);font-size:14px;line-height:1.8}
+.gbs-month-content ul{padding-left:20px;margin:15px 0 0}
+.gbs-month-content li::marker{color:var(--blue)}
+.gbs-highlight{display:inline-block;background:var(--blue);color:#fff;padding:7px 12px;border-radius:20px;font-size:10px;font-weight:800;margin-left:8px}
+.gbs-final{margin:85px auto 0;max-width:900px;text-align:center;padding:55px 30px;border-radius:28px;color:#fff;background:linear-gradient(130deg,#1555c9,#2787f5);box-shadow:0 20px 50px rgba(23,105,232,.18)}
+.gbs-final .gbs-label{background:rgba(255,255,255,.17);color:#fff}
+.gbs-final h3{max-width:650px;margin:22px auto 15px;font-size:clamp(26px,4vw,38px);line-height:1.2}
+.gbs-final p{max-width:650px;margin:auto;line-height:1.8;color:#eaf2ff;font-size:15px}
+.gbs-button{display:inline-flex;gap:14px;align-items:center;justify-content:center;margin-top:27px;padding:17px 30px;border-radius:40px;background:#fff;color:var(--blue-dark);text-decoration:none;font-weight:800;transition:transform .2s ease,box-shadow .2s ease}
+.gbs-button:hover{transform:translateY(-3px);box-shadow:0 8px 25px rgba(0,0,0,.15)}
+.gbs-final small{display:block;margin-top:22px;color:#eaf2ff;font-size:12px}
+@media(max-width:800px){.gbs-skills{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.gbs-program{padding:55px 15px}.gbs-heading{margin-bottom:55px}.gbs-skills{grid-template-columns:1fr}.gbs-skill{padding:23px}.gbs-month{grid-template-columns:1fr;gap:15px;padding:23px}.gbs-month-number{width:57px;height:57px;font-size:22px}.gbs-month-content h4{font-size:20px}.gbs-highlight{margin:8px 0 0}.gbs-final{padding:40px 22px}.gbs-duration span{font-size:10px}}
+
+
+/* Salah Coach — complete programme, outcomes and pricing */
+.sc-program{--sc-blue:#1769e8;--sc-dark:#104bb5;--sc-light:#edf4ff;--sc-text:#172b4d;--sc-muted:#687991;background:#f7faff;color:var(--sc-text);padding:85px 20px;font-family:inherit;overflow:hidden}
+.sc-container{max-width:1120px;margin:auto}
+.sc-hero{text-align:center;max-width:790px;margin:0 auto 80px}
+.sc-eyebrow{display:inline-block;padding:9px 16px;border-radius:30px;background:#e7f0ff;color:var(--sc-blue);font-size:11px;font-weight:800;letter-spacing:1.2px}
+.sc-hero h2{font-size:clamp(34px,5vw,56px);font-weight:850;line-height:1.15;letter-spacing:-1.5px;margin:24px 0 18px}
+.sc-hero h2 span{color:var(--sc-blue)}
+.sc-hero>p{max-width:650px;margin:auto;color:var(--sc-muted);font-size:16px;line-height:1.8}
+.sc-info{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin-top:28px}
+.sc-info span{background:#fff;border:1px solid #dce8fa;padding:12px 17px;border-radius:30px;color:var(--sc-dark);font-size:11px;font-weight:800}
+.sc-section-heading{text-align:center;margin:0 auto 35px}
+.sc-section-heading h3{font-size:clamp(25px,3vw,36px);font-weight:850;margin:17px 0 10px}
+.sc-section-heading p{color:var(--sc-muted);font-size:15px;line-height:1.7}
+.sc-skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.sc-card{padding:27px;background:#fff;border:1px solid #e3ecf9;border-radius:19px;transition:transform .25s,box-shadow .25s,border-color .25s}
+.sc-card:hover{transform:translateY(-5px);border-color:#a9caff;box-shadow:0 12px 35px rgba(23,105,232,.09)}
+.sc-icon{width:49px;height:49px;display:grid;place-items:center;border-radius:14px;background:var(--sc-light);font-size:23px;margin-bottom:18px}
+.sc-card h4{margin:0 0 10px;font-size:17px;font-weight:800}
+.sc-card p{margin:0;color:var(--sc-muted);font-size:14px;line-height:1.75}
+.sc-roadmap-heading{margin-top:100px;margin-bottom:45px}
+.sc-roadmap{display:grid;gap:20px;max-width:900px;margin:auto}
+.sc-month{display:grid;grid-template-columns:80px 1fr;gap:25px;background:#fff;border:1px solid #e3ecf9;border-radius:22px;padding:30px;box-shadow:0 8px 25px rgba(22,61,115,.035)}
+.sc-featured{border:2px solid var(--sc-blue);background:linear-gradient(120deg,#eff6ff,#fff)}
+.sc-number{width:68px;height:68px;display:grid;place-items:center;border-radius:19px;background:var(--sc-light);color:var(--sc-blue);font-size:26px;font-weight:900}
+.sc-month-label{display:inline-block;color:var(--sc-blue);font-size:11px;font-weight:900;letter-spacing:1px;margin:5px 0 12px}
+.sc-month h4{margin:0 0 12px;font-size:23px;font-weight:850}
+.sc-month p,.sc-month li{color:var(--sc-muted);font-size:14px;line-height:1.8}
+.sc-month ul{padding-left:20px;margin:14px 0 0}
+.sc-month li::marker{color:var(--sc-blue)}
+.sc-practical{display:inline-block;margin:0 0 12px 8px;padding:7px 11px;border-radius:20px;background:var(--sc-blue);color:#fff;font-size:10px;font-weight:800}
+.sc-outcomes{max-width:900px;margin:80px auto 0;padding:40px;border-radius:24px;background:#fff;border:1px solid #e3ecf9}
+.sc-outcomes h3{margin:18px 0 25px;font-size:27px;font-weight:850}
+.sc-outcome-grid{display:grid;grid-template-columns:1fr 1fr;gap:17px}
+.sc-outcome-grid div{color:var(--sc-text);font-size:14px;line-height:1.6;font-weight:600}
+.sc-price{margin:85px auto;text-align:center}
+.sc-price h3{font-size:clamp(27px,4vw,38px);margin:18px 0 30px;font-weight:850}
+.sc-price-card{max-width:480px;margin:auto;padding:36px;border-radius:25px;background:#fff;border:1px solid #dce8fa;box-shadow:0 15px 45px rgba(23,105,232,.08)}
+.sc-price-label{color:var(--sc-blue);font-size:11px;font-weight:900;letter-spacing:1px}
+.sc-price-amount{margin-top:20px;color:var(--sc-blue);font-size:54px;font-weight:900;letter-spacing:-2px}
+.sc-price-amount small{font-size:17px;letter-spacing:0;font-weight:700}
+.sc-price-total{margin:5px 0 25px;color:var(--sc-muted);font-size:14px}
+.sc-price-details{display:grid;gap:14px;text-align:left;padding:23px 0;border-top:1px solid #e9eff8}
+.sc-price-details span{font-size:13px;color:var(--sc-text);line-height:1.6}
+.sc-cta{display:inline-flex;justify-content:center;align-items:center;gap:13px;width:100%;padding:17px 25px;border-radius:40px;background:var(--sc-blue);color:#fff;text-decoration:none;font-size:14px;font-weight:800;transition:background .2s,transform .2s}
+.sc-cta:hover{background:var(--sc-dark);transform:translateY(-2px)}
+.sc-final{max-width:900px;margin:auto;padding:55px 30px;text-align:center;border-radius:28px;color:#fff;background:linear-gradient(130deg,#1555c9,#2787f5);box-shadow:0 20px 50px rgba(23,105,232,.18)}
+.sc-final .sc-eyebrow{color:#fff;background:rgba(255,255,255,.17)}
+.sc-final h3{max-width:680px;margin:22px auto 15px;font-size:clamp(26px,4vw,38px);line-height:1.25;font-weight:850}
+.sc-final p{max-width:650px;margin:auto;color:#eaf2ff;font-size:15px;line-height:1.8}
+.sc-white-cta{width:auto;margin-top:27px;padding:17px 30px;background:#fff;color:var(--sc-dark)}
+.sc-white-cta:hover{background:#edf4ff;color:var(--sc-dark)}
+.sc-final small{display:block;margin-top:22px;color:#eaf2ff;font-size:12px;line-height:1.6}
+@media(max-width:800px){.sc-skills{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.sc-program{padding:55px 15px}.sc-skills{grid-template-columns:1fr}.sc-card{padding:23px}.sc-month{grid-template-columns:1fr;gap:15px;padding:23px}.sc-number{width:57px;height:57px;font-size:22px}.sc-month h4{font-size:20px}.sc-practical{margin:5px 0 10px}.sc-outcomes{padding:27px 22px}.sc-outcome-grid{grid-template-columns:1fr}.sc-price-card{padding:27px 21px}.sc-final{padding:40px 22px}.sc-info span{font-size:10px}}
+
+
+/* CLUB BUSINESS BY SALAH — PROGRAMME */
+.cbs-program{--cbs-blue:#1769e8;--cbs-dark:#104bb5;--cbs-light:#edf4ff;--cbs-text:#172b4d;--cbs-muted:#687991;background:#f7faff;color:var(--cbs-text);padding:85px 20px;font-family:inherit;overflow:hidden}
+.cbs-container{max-width:1120px;margin:auto}.cbs-program *{box-sizing:border-box}
+.cbs-eyebrow{display:inline-block;padding:9px 16px;border-radius:30px;background:#e7f0ff;color:var(--cbs-blue);font-size:11px;font-weight:800;letter-spacing:1.2px}
+.cbs-hero{text-align:center;max-width:820px;margin:0 auto 100px}.cbs-hero h2{font-size:clamp(35px,5vw,59px);font-weight:850;line-height:1.13;letter-spacing:-1.7px;margin:25px 0 20px}.cbs-hero h2 span{color:var(--cbs-blue)}.cbs-hero>p{max-width:690px;margin:auto;color:var(--cbs-muted);font-size:16px;line-height:1.85}
+.cbs-info{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin:30px 0}.cbs-info span{background:white;border:1px solid #dce8fa;padding:12px 17px;border-radius:30px;color:var(--cbs-dark);font-size:11px;font-weight:800}
+.cbs-button{display:inline-flex;justify-content:center;align-items:center;gap:13px;padding:17px 30px;border-radius:40px;background:var(--cbs-blue);color:white;text-decoration:none;font-size:14px;font-weight:800;transition:.25s}.cbs-button:hover{background:var(--cbs-dark);transform:translateY(-3px)}.cbs-hero-note{margin-top:18px;color:var(--cbs-muted);font-size:12px}
+.cbs-section-heading{max-width:760px;text-align:center;margin:0 auto 40px}.cbs-section-heading h3{font-size:clamp(27px,3.5vw,38px);line-height:1.2;font-weight:850;margin:18px 0 12px;letter-spacing:-.7px}.cbs-section-heading p{color:var(--cbs-muted);font-size:15px;line-height:1.8;margin:0}
+.cbs-benefits,.cbs-weekly,.cbs-skills-section{margin-bottom:105px}.cbs-benefit-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.cbs-benefit-card{background:white;border:1px solid #e3ecf9;border-radius:21px;padding:29px;transition:.25s}.cbs-benefit-card:hover,.cbs-skill-card:hover{transform:translateY(-5px);border-color:#a9caff;box-shadow:0 14px 35px rgba(23,105,232,.08)}
+.cbs-icon{width:51px;height:51px;display:grid;place-items:center;background:var(--cbs-light);border-radius:15px;font-size:23px;margin-bottom:18px}.cbs-mini-label{display:block;color:var(--cbs-blue);font-size:10px;font-weight:900;letter-spacing:1px;margin-bottom:10px}.cbs-benefit-card h4{font-size:20px;font-weight:850;margin:0 0 10px}.cbs-benefit-card p{color:var(--cbs-muted);font-size:14px;line-height:1.8;margin:0}.cbs-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}.cbs-tags span{background:var(--cbs-light);color:var(--cbs-dark);padding:8px 11px;border-radius:20px;font-size:10px;font-weight:800}
+.cbs-week-list{max-width:940px;margin:auto;display:grid;gap:17px}.cbs-week{display:grid;grid-template-columns:65px 1fr 55px;align-items:start;gap:23px;padding:28px;border:1px solid #e3ecf9;background:white;border-radius:21px;transition:.25s}.cbs-week:hover{border-color:#a9caff;box-shadow:0 10px 30px rgba(23,105,232,.06)}.cbs-week-featured{border:2px solid var(--cbs-blue);background:linear-gradient(120deg,#eff6ff,#fff)}.cbs-week-number{width:60px;height:60px;display:grid;place-items:center;border-radius:17px;background:var(--cbs-light);color:var(--cbs-blue);font-size:23px;font-weight:900}.cbs-week-label{display:block;color:var(--cbs-blue);font-size:10px;font-weight:900;letter-spacing:1px;margin:4px 0 11px}.cbs-week h4{font-size:21px;font-weight:850;margin:0 0 10px;line-height:1.35}.cbs-week p,.cbs-week li{color:var(--cbs-muted);font-size:14px;line-height:1.8}.cbs-week p{margin:0}.cbs-week ul{padding-left:19px;margin:12px 0 0}.cbs-week li::marker{color:var(--cbs-blue)}.cbs-week-icon{width:50px;height:50px;display:grid;place-items:center;background:var(--cbs-light);border-radius:15px;font-size:23px}
+.cbs-skills{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.cbs-skill-card{padding:26px;background:white;border:1px solid #e3ecf9;border-radius:19px;transition:.25s}.cbs-skill-card h4{font-size:17px;font-weight:850;margin:0 0 10px}.cbs-skill-card p{color:var(--cbs-muted);font-size:14px;line-height:1.8;margin:0}
+.cbs-roadmap-section{margin-bottom:100px}.cbs-roadmap{display:grid;gap:20px;max-width:920px;margin:auto}.cbs-month{display:grid;grid-template-columns:75px 1fr;gap:24px;padding:30px;background:white;border:1px solid #e3ecf9;border-radius:22px;box-shadow:0 8px 25px rgba(22,61,115,.035)}.cbs-month-featured{border:2px solid var(--cbs-blue);background:linear-gradient(120deg,#eff6ff,#fff)}.cbs-number{width:65px;height:65px;display:grid;place-items:center;border-radius:18px;background:var(--cbs-light);color:var(--cbs-blue);font-size:25px;font-weight:900}.cbs-month-label{display:inline-block;color:var(--cbs-blue);font-size:11px;font-weight:900;letter-spacing:1px;margin:5px 0 12px}.cbs-month h4{margin:0 0 12px;font-size:22px;font-weight:850;line-height:1.35}.cbs-month p,.cbs-month li{color:var(--cbs-muted);font-size:14px;line-height:1.8}.cbs-month ul{padding-left:20px;margin:14px 0 0}.cbs-month li::marker{color:var(--cbs-blue)}.cbs-practical{display:inline-block;margin:0 0 12px 8px;padding:7px 11px;border-radius:20px;background:var(--cbs-blue);color:white;font-size:10px;font-weight:800}
+.cbs-outcomes{max-width:920px;margin:0 auto 100px;padding:42px;border-radius:25px;background:white;border:1px solid #e3ecf9}.cbs-outcomes h3{max-width:650px;font-size:clamp(25px,3vw,32px);font-weight:850;line-height:1.3;margin:18px 0 12px}.cbs-outcomes-intro{color:var(--cbs-muted);font-size:14px;line-height:1.8;margin-bottom:28px}.cbs-outcome-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.cbs-outcome-grid div{display:flex;align-items:flex-start;gap:10px;font-size:14px;font-weight:650;line-height:1.7}.cbs-outcome-grid span{color:var(--cbs-blue);font-weight:900}
+.cbs-final{max-width:950px;margin:auto;padding:60px 30px;text-align:center;border-radius:28px;color:white;background:linear-gradient(130deg,#1555c9,#2787f5);box-shadow:0 20px 50px rgba(23,105,232,.18)}.cbs-final .cbs-eyebrow{color:white;background:rgba(255,255,255,.17)}.cbs-final h3{max-width:700px;margin:23px auto 16px;font-size:clamp(27px,4vw,40px);line-height:1.25;font-weight:850}.cbs-final p{max-width:650px;margin:auto;color:#eaf2ff;font-size:15px;line-height:1.85}.cbs-white-button{width:auto;margin-top:28px;padding:17px 32px;background:white;color:var(--cbs-dark)}.cbs-white-button:hover{background:#edf4ff;color:var(--cbs-dark)}.cbs-final small{display:block;margin-top:23px;color:#eaf2ff;font-size:12px;line-height:1.7}
+@media(max-width:850px){.cbs-skills{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.cbs-program{padding:55px 15px}.cbs-hero{margin-bottom:70px}.cbs-hero h2{font-size:36px}.cbs-hero>p{font-size:14px}.cbs-info{gap:8px}.cbs-info span{font-size:9px;padding:10px 12px}.cbs-benefit-grid,.cbs-skills{grid-template-columns:1fr}.cbs-benefit-card,.cbs-skill-card{padding:23px}.cbs-week{grid-template-columns:52px 1fr;gap:15px;padding:21px}.cbs-week-number{width:50px;height:50px;font-size:20px}.cbs-week-icon{display:none}.cbs-week h4{font-size:18px}.cbs-week p,.cbs-week li{font-size:13px}.cbs-month{grid-template-columns:1fr;gap:15px;padding:23px}.cbs-number{width:55px;height:55px;font-size:22px}.cbs-month h4{font-size:20px}.cbs-practical{margin:5px 0 10px}.cbs-outcomes{padding:28px 22px}.cbs-outcome-grid{grid-template-columns:1fr;gap:15px}.cbs-final{padding:42px 22px}.cbs-final h3{font-size:29px}.cbs-benefits,.cbs-weekly,.cbs-skills-section,.cbs-roadmap-section{margin-bottom:75px}}
