@@ -6,8 +6,8 @@
 - [x] Prepare a Vite build change to publish the contents of `website/` at the output root.
 - [ ] Run production build and TypeScript checks.
 - [ ] Deploy the branch after review.
-- [ ] Verify public HTTP 200 for `/robots.txt`, `/sitemap.xml`, `/fr/`, `/ar/`, `/en/` and `/assets/*`.
-- [ ] Verify `/focusos` still serves the FocusOS app.
+- [ ] Verify public HTTP 200 for `/`, `/robots.txt`, `/sitemap.xml` and `/assets/*`.
+- [ ] Verify `/focusos` still serves the FocusOS app.\n- [x] Exclude legacy `/fr/`, `/ar/` and `/en/` pages from sitemap/build until brand and language architecture are corrected.
 - [ ] Confirm Vercel Root Directory and output configuration.
 
 ## P1 — Canonical and commercial consistency
