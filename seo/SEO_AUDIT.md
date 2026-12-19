@@ -9,7 +9,7 @@
 
 The website has a relevant commercial theme: practical digital marketing, Meta Ads, e-commerce, business development and applied AI training. The strongest positioning opportunity is to connect these skills to practical business execution rather than present a generic list of courses.
 
-The highest-priority technical issue is the publishing path for static website files. The repository stores the public site under `website/`, while the Vite build currently copies that directory into `dist/website/`. In a repository-root Vercel build, this leaves the language routes and SEO files nested instead of publishing them at the domain root. The public checks performed on 2026-12-19 returned 404 for `/robots.txt`, `/sitemap.xml`, `/fr/`, `/ar/` and `/en/`.
+The highest-priority technical issue is the publishing path for static website files. The repository stores the public site under `website/`, while the Vite build currently copies that directory into `dist/website/`. In a repository-root Vercel build, this leaves the language routes and SEO files nested instead of publishing them at the domain root. The public checks performed on 2026-12-19 returned 404 for `/robots.txt`, `/sitemap.xml`, `/fr/`, `/ar/` and `/en/`. The SEO branch is designed to publish only the root homepage, robots and sitemap; legacy locale routes remain excluded pending a proper rebuild.
 
 A code change was prepared on branch `seo/fix-public-routes-and-seo-baseline` to copy the contents of `website/` into the build output root while retaining the FocusOS app at `/focusos`. The active root landing page metadata, Course schema, registration price and form payload have also been updated on this branch. All changes still require a successful build and deployment verification.
 
@@ -34,8 +34,8 @@ A code change was prepared on branch `seo/fix-public-routes-and-seo-baseline` to
 - `website/fr/index.html`, `website/ar/index.html` and `website/en/index.html` contain language-specific page metadata and alternate hreflang links.
 - The French page includes Course JSON-LD with a total listed price of 858 MAD and a two-month duration.
 - `website/robots.txt` exists and references the root sitemap URL.
-- `website/sitemap.xml` exists and lists the French, Arabic and English paths.
-- The Vite build previously copied the website to `dist/website/`, while only copying its assets and homepage to the output root. This is inconsistent with the root-level sitemap and language URLs.
+- `website/sitemap.xml` originally listed `/fr/`, `/ar/` and `/en/`; the SEO branch now limits it to the active canonical root page because those legacy routes use a different brand.
+- The Vite build previously copied the website to `dist/website/`, while only copying its assets and homepage to the output root. The SEO branch now copies root SEO files and assets while excluding legacy locale directories.
 - `vercel.json` preserves a rewrite for the FocusOS application at `/focusos`.
 - `website/README.md` recommends setting the Vercel Root Directory to `website`; the active Vercel project settings were not accessible during this audit.
 
