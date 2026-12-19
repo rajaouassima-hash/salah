@@ -26,7 +26,7 @@ export default defineConfig(() => {
             fs.cpSync(srcAssets, distAssets, {recursive: true, force: true});
           }
 
-          // Keep the FocusOS app available at /focusos while serving Club Business at /.
+          // Keep the FocusOS app available at /focusos while serving Salah Coach at /.
           const websiteDir = path.resolve(__dirname, 'website');
           const focusosDir = path.resolve(distDir, 'focusos');
           const distIndex = path.resolve(distDir, 'index.html');
