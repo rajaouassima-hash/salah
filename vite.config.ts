@@ -36,12 +36,16 @@ export default defineConfig(() => {
             fs.copyFileSync(distIndex, path.resolve(focusosDir, 'index.html'));
           }
 
-          // Publish the website directory contents at the domain root. This makes
-          // /robots.txt, /sitemap.xml, /fr/, /ar/, /en/ and /assets/* reachable
-          // when Vercel builds from the repository root. Keeping these files under
-          // /website would leave the public SEO endpoints and language routes at 404.
+          // Publish the active Salah Coach site and SEO files at the output root.
+          // The legacy /fr, /ar and /en folders contain an older Club Business page
+          // with a different brand identity. Do not publish those routes until they
+          // are rebuilt as consistent, crawlable Salah Coach language pages.
           if (fs.existsSync(websiteDir)) {
+            const unpublishedLegacyRoutes = new Set(['fr', 'ar', 'en']);
             for (const entry of fs.readdirSync(websiteDir)) {
+              if (unpublishedLegacyRoutes.has(entry)) {
+                continue;
+              }
               const sourcePath = path.resolve(websiteDir, entry);
               const destinationPath = path.resolve(distDir, entry);
               fs.cpSync(sourcePath, destinationPath, {recursive: true, force: true});
