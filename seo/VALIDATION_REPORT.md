@@ -12,7 +12,7 @@
 | Open Graph URL | Pass | One `og:url` pointing to canonical root |
 | Title updated | Pass | Targets formation marketing digital au Maroc |
 | Meta description updated | Pass | Describes two-month programme and confirmed price |
-| Course JSON-LD present | Pass | Course with 858 MAD offer and P2M duration |
+| WebSite JSON-LD present | Pass | Valid JSON-LD with site name Salah Coach and canonical root URL |
 | Old 1,200 DH / 1,700 DH values removed from active HTML/JS | Pass | String scan of active homepage and registration script |
 | Old five-week cohort dates removed from active HTML/JS | Pass | String scan |
 | Old 500 DH editing add-on removed from active registration UI | Pass | No add-on field or price calculation remains |
