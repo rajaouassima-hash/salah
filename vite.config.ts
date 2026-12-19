@@ -28,24 +28,23 @@ export default defineConfig(() => {
 
           // Keep the FocusOS app available at /focusos while serving Club Business at /.
           const websiteDir = path.resolve(__dirname, 'website');
-          const websiteIndex = path.resolve(websiteDir, 'index.html');
-          const websiteAssets = path.resolve(websiteDir, 'assets');
           const focusosDir = path.resolve(distDir, 'focusos');
           const distIndex = path.resolve(distDir, 'index.html');
-          const distPublicAssets = path.resolve(distDir, 'assets');
 
           if (fs.existsSync(distIndex)) {
             fs.mkdirSync(focusosDir, {recursive: true});
             fs.copyFileSync(distIndex, path.resolve(focusosDir, 'index.html'));
           }
 
+          // Publish the website directory contents at the domain root. This makes
+          // /robots.txt, /sitemap.xml, /fr/, /ar/, /en/ and /assets/* reachable
+          // when Vercel builds from the repository root. Keeping these files under
+          // /website would leave the public SEO endpoints and language routes at 404.
           if (fs.existsSync(websiteDir)) {
-            fs.cpSync(websiteDir, path.resolve(distDir, 'website'), {recursive: true, force: true});
-            if (fs.existsSync(websiteAssets)) {
-              fs.cpSync(websiteAssets, distPublicAssets, {recursive: true, force: true});
-            }
-            if (fs.existsSync(websiteIndex)) {
-              fs.copyFileSync(websiteIndex, distIndex);
+            for (const entry of fs.readdirSync(websiteDir)) {
+              const sourcePath = path.resolve(websiteDir, entry);
+              const destinationPath = path.resolve(distDir, entry);
+              fs.cpSync(sourcePath, destinationPath, {recursive: true, force: true});
             }
           }
         },
