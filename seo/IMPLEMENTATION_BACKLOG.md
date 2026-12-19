@@ -13,16 +13,16 @@
 ## P1 — Canonical and commercial consistency
 
 - [ ] Confirm Salah Coach vs Club Business by Salah brand naming.
-- [ ] Confirm the current programme price, duration and cohort dates.
+- [x] Confirm official group programme: 429 DH/month × 2 months = 858 DH total.\n- [x] Remove obsolete 1,200 DH / five-week price and 500 DH add-on from active registration flow.\n- [x] Remove stale cohort dates from registration and use dates to be confirmed.
 - [ ] Confirm Rabat / Casablanca in-person delivery.
-- [ ] Align root and language-page canonical strategy.
+- [ ] Review language architecture: root page uses client-side language switching; nested pages are older separate pages and should not be published without a canonical/brand migration decision.
 - [ ] Align sitemap URLs with canonical URLs and hreflang alternates.
-- [ ] Confirm Course structured data matches the current offer exactly.
+- [x] Update Course Offer price to 858 MAD and duration to two months.
 
 ## P2 — On-page SEO
 
-- [ ] Choose one primary query intent for the French landing page.
-- [ ] Improve title and meta description after confirming the brand and offer.
+- [x] Set homepage primary intent to formation marketing digital au Maroc.
+- [x] Update title, meta description, Open Graph metadata and Course structured data for the confirmed Salah Coach offer.
 - [ ] Ensure one descriptive H1 and logical heading hierarchy per language.
 - [ ] Add descriptive alt text to meaningful images.
 - [ ] Replace irrelevant or unlicensed external images.
