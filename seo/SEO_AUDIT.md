@@ -11,7 +11,7 @@ The website has a relevant commercial theme: practical digital marketing, Meta A
 
 The highest-priority technical issue is the publishing path for static website files. The repository stores the public site under `website/`, while the Vite build currently copies that directory into `dist/website/`. In a repository-root Vercel build, this leaves the language routes and SEO files nested instead of publishing them at the domain root. The public checks performed on 2026-12-19 returned 404 for `/robots.txt`, `/sitemap.xml`, `/fr/`, `/ar/` and `/en/`.
 
-A code change was prepared on branch `seo/fix-public-routes-and-seo-baseline` to copy the contents of `website/` into the build output root while retaining the FocusOS app at `/focusos`. It still requires a successful build and deployment verification.
+A code change was prepared on branch `seo/fix-public-routes-and-seo-baseline` to copy the contents of `website/` into the build output root while retaining the FocusOS app at `/focusos`. The active root landing page metadata, Course schema, registration price and form payload have also been updated on this branch. All changes still require a successful build and deployment verification.
 
 ## Verified live-page facts
 
@@ -24,7 +24,7 @@ A code change was prepared on branch `seo/fix-public-routes-and-seo-baseline` to
 - It describes one-to-one coaching with price on request.
 - It describes two live sessions per week, two hours each.
 - It describes online delivery and a Rabat Agdal in-person option.
-- The registration section also displays 1,200 DH, five weeks, Casablanca, and dates 13–27 December 2026.
+- The source registration section previously displayed an obsolete 1,200 DH / five-week offer, a 500 DH editing add-on, Casablanca and dates 13–27 December 2026. These were confirmed as inconsistent with the current official offer and removed from the active registration flow on the SEO branch.
 - The page explicitly avoids presenting invented student testimonials as real reviews; preserve this trust signal.
 - Two externally hosted image URLs were observed, one from a Manchester University resource domain and one from a CCI Nantes domain. Confirm usage rights and relevance; replace with original or properly licensed images if they do not accurately represent the programme.
 
@@ -45,7 +45,7 @@ A code change was prepared on branch `seo/fix-public-routes-and-seo-baseline` to
 |---|---|---|---|
 | P0 | SEO files and language routes return 404 on the live domain | Public checks of robots, sitemap and language paths | Correct deployment output and verify after deploy |
 | P0 | Active Vercel Root Directory is unknown | Repository README and live route mismatch | Confirm project build/root-directory settings in Vercel |
-| P1 | Conflicting commercial offers | Live page shows 858 DH total and a separate 1,200 DH / five-week registration offer | Confirm the current offer before changing copy or schema |
+| P1 | Conflicting commercial offers | Source registration markup contained 1,200 DH / five weeks and a 500 DH add-on while the current programme is 429 DH/month for two months | Updated active registration UI, form payload and Course schema to 858 DH total; next dates marked to be confirmed |
 | P1 | Brand naming is inconsistent | Live page uses Salah Coach; repository language pages use Club Business by Salah | Confirm the public-facing brand name and align titles, copy and structured data |
 | P1 | Canonical and sitemap architecture needs one source of truth | Root homepage canonical is root; sitemap lists /fr, /ar, /en | Decide whether French canonical is / or /fr/ and align redirects, canonicals and sitemap |
 | P1 | Language routes are not publicly reachable | /fr/, /ar/, /en/ return 404 | Publish static routes at root and validate hreflang |
