@@ -41,3 +41,10 @@ The registration form posts to the configured Google Apps Script Web App URL in 
 - Replace illustrative external images with authentic, authorized programme photos.
 - Publish only verified testimonials and case studies.
 - Do not claim guaranteed results, employment, income or unsupported credentials.
+
+## Editing rules for SEO
+
+- French copy lives in `index.html`. When you change a French text, update the matching `fr` key in `assets/script.js` too, so both stay identical.
+- The FAQ appears twice: in the visible FAQ and in the JSON-LD `FAQPage`. Change both together.
+- WhatsApp contact: 07 17 62 69 67, pre-filled message "Inscription formation".
+- After a content change, update `<lastmod>` in `sitemap.xml` and the offer details in `llms.txt` if they changed.

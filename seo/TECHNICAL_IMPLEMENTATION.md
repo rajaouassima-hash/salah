@@ -67,3 +67,11 @@ The connected Vercel project settings were not directly inspected. Confirm these
 - Run Lighthouse and PageSpeed Insights on the deployed page.
 - Replace externally hosted illustrative images with authentic, authorized programme photos when available.
 - Consider dedicated /en/ and /ar/ pages only after unique localized content and a stable URL strategy are ready.
+
+## Update 2026-12-19
+
+- **Language copy.** French text is served in the HTML and is what crawlers and link previews read. `setLanguage()` now keeps the French HTML untouched and restores it when the visitor switches back to FR; EN and AR still come from the dictionaries. Before this change the French dictionary replaced the H1 and 11 other strings after load, so raw HTML and rendered DOM disagreed.
+- **Structured data.** One JSON-LD `@graph`: `WebSite`, `EducationalOrganization` (telephone, Rabat, `makesOffer` 858 MAD), `Person` (Salah Habchi) and `FAQPage`. Course list markup is still deferred for the reasons above. FAQ rich results are limited by Google to authoritative government and health sites, so `FAQPage` is there for machine understanding, not for a rich result. Keep the FAQ JSON-LD identical to the visible FAQ when either changes.
+- **Images.** The two training-format photos were hot-linked from third-party sites (one returned 403). They are replaced by local CSS visuals until authorised session photos exist.
+- **AI crawlers.** `llms.txt` summarises the offer, the programme, limits (not a diploma, no income guarantee) and contact links.
+- **FocusOS.** `/focusos` serves an unrelated app from the same build; its HTML now carries `noindex, nofollow`.
