@@ -22,7 +22,7 @@ The root page's language selector changes visible text using client-side JavaScr
 - Rewrote the meta description around the real programme and price.
 - Updated Open Graph title, description, URL and locale.
 - Removed the obsolete meta keywords tag (Google does not use it for ranking).
-- Added Course JSON-LD with the confirmed total price of 858 MAD and a two-month duration.
+- Added Google-supported `WebSite` JSON-LD with the preferred site name `Salah Coach`, and added `og:site_name`.\n- Did not add `Course` rich-result markup: the current offer is one group programme, while Google's Course list rich result requires at least three courses and an ItemList.
 - Preserved the existing canonical root URL and one H1.
 - Replaced the stale five-week registration heading, dates and 1,200 DH price with the confirmed two-month offer.
 
@@ -48,7 +48,7 @@ Expected repository-root Vercel configuration for this architecture:
 
 The connected Vercel project settings were not directly inspected. Confirm these values before merging or deploying. If Vercel is configured with Root Directory = `website`, the Vite plugin change will not run and the deployment plan must be adjusted.
 
-## Remaining technical work
+## Structured data decision\n\nGoogle retired the old Course Info search feature in 2025. The current Course list feature has separate eligibility requirements, including at least three genuine courses and an ItemList. Salah Coach currently presents one group programme with modules, not three separate courses. Keep Course list markup out until there are three distinct courses with their own content and URLs. Use WebSite structured data for the homepage site name instead.\n\n## Remaining technical work
 
 - Run `npm run build` and `npm run lint` in the repository environment.
 - Verify `dist/index.html`, `dist/robots.txt`, `dist/sitemap.xml`, `dist/assets/script.js` exist after build.
