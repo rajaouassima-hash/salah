@@ -15,35 +15,35 @@ function notify(message){toast.textContent=message;toast.classList.add("show");w
 function copyText(text){if(navigator.clipboard&&window.isSecureContext)return navigator.clipboard.writeText(text);const area=document.createElement("textarea");area.value=text;area.style.position="fixed";area.style.opacity="0";document.body.appendChild(area);area.select();const ok=document.execCommand("copy");area.remove();return ok?Promise.resolve():Promise.reject(new Error("Copy unavailable"))}
 const enrollment=document.getElementById("enrollment");
 enrollment.addEventListener("invalid",event=>{const status=document.getElementById("enrollStatus");status.textContent="Merci de compléter le champ obligatoire : "+(event.target.labels?.[0]?.innerText||event.target.name||"champ requis")+". ";},true);
+const PROGRAM_MONTHLY_PRICE=429;
+const PROGRAM_DURATION_MONTHS=2;
+const PROGRAM_TOTAL_PRICE=PROGRAM_MONTHLY_PRICE*PROGRAM_DURATION_MONTHS;
 const totalPrice=document.getElementById("totalPrice");
-const addonPriceLine=document.getElementById("addonPriceLine");
-function updateRegistrationTotal(){const selected=enrollment.querySelector('input[name="addon"]:checked');const withAddon=selected&&selected.value==="yes";totalPrice.textContent=withAddon?"1700 Dhs":"1200 Dhs";addonPriceLine.hidden=!withAddon}
-enrollment.querySelectorAll('input[name="addon"]').forEach(input=>input.addEventListener("change",updateRegistrationTotal));
+totalPrice.textContent=PROGRAM_TOTAL_PRICE+" DH";
 // Paste the deployed Google Apps Script Web App URL here to activate Google Sheets.
 const GOOGLE_SHEETS_WEB_APP_URL = "https://script.google.com/macros/s/AKfycbziZDGbwP3yewOPJJVsrrRhyYwpmxxie9owsXzCwgvtxhGFD22xoixoWtaoi5ZZm0s7cg/exec";
 enrollment.addEventListener("submit",async e=>{
   e.preventDefault();
   if(!enrollment.reportValidity())return;
   const d=new FormData(enrollment);
-  const withAddon=d.get("addon")==="yes";
-  const total=withAddon?1700:1200;
+  const total=PROGRAM_TOTAL_PRICE;
   const payload={
     submittedAt:new Date().toISOString(),
-    session:"13 Déc 2026 → 27 Déc 2026",
+    session:"Dates à confirmer avec le prochain groupe",
     fullName:String(d.get("name")||"").trim(),
     phone:String(d.get("phone")||"").trim(),
     email:String(d.get("email")||"").trim(),
     participationMode:String(d.get("mode")||""),
     objective:String(d.get("objective")||""),
-    editingAddon:withAddon?"Oui (+500 Dhs)":"Non",
-    trainingPrice:1200,
-    addonPrice:withAddon?500:0,
+    editingAddon:"Non",
+    trainingPrice:total,
+    addonPrice:0,
     totalPrice:total,
-    currency:"Dhs",
-    duration:"Formation initiale — 5 semaines",
+    monthlyPrice:PROGRAM_MONTHLY_PRICE,
+    duration:"Formation groupe — 2 mois",
     source:window.location.href
   };
-  const message=["DEMANDE D'INSCRIPTION — SALAH COACH","Prochaine session : "+payload.session,"Nom complet : "+payload.fullName,"Téléphone : "+payload.phone,"Email : "+(payload.email||"Non renseigné"),"Mode de participation : "+payload.participationMode,"Objectif : "+payload.objective,"Supplément Editing (CapCut + Canva) : "+payload.editingAddon,"Total à régler : "+total+" Dhs","Formation initiale — 5 semaines"].join("\\n");
+  const message=["DEMANDE D'INSCRIPTION — SALAH COACH","Programme : formation groupe — 2 mois","Prochaine session : "+payload.session,"Nom complet : "+payload.fullName,"Téléphone : "+payload.phone,"Email : "+(payload.email||"Non renseigné"),"Mode de participation : "+payload.participationMode,"Objectif : "+payload.objective,"Tarif : 429 DH/mois × 2 mois","Total du programme : "+total+" DH"].join("\\n");
   const status=document.getElementById("enrollStatus");
   const submitButton=enrollment.querySelector('button[type="submit"]');
   if(!GOOGLE_SHEETS_WEB_APP_URL){
@@ -59,7 +59,7 @@ enrollment.addEventListener("submit",async e=>{
     status.textContent="Votre demande a été transmise. Notre équipe vérifiera votre inscription et vous contactera.";
     notify("Demande transmise à Google Sheets.");
     enrollment.reset();
-    updateRegistrationTotal();
+    totalPrice.textContent=PROGRAM_TOTAL_PRICE+" DH";
   }catch(err){
     status.textContent="L'envoi n'a pas abouti. Veuillez réessayer ou contacter notre équipe.";
     notify("Erreur d'envoi. Réessayez.");

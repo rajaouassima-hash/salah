@@ -26,26 +26,29 @@ export default defineConfig(() => {
             fs.cpSync(srcAssets, distAssets, {recursive: true, force: true});
           }
 
-          // Keep the FocusOS app available at /focusos while serving Club Business at /.
+          // Keep the FocusOS app available at /focusos while serving Salah Coach at /.
           const websiteDir = path.resolve(__dirname, 'website');
-          const websiteIndex = path.resolve(websiteDir, 'index.html');
-          const websiteAssets = path.resolve(websiteDir, 'assets');
           const focusosDir = path.resolve(distDir, 'focusos');
           const distIndex = path.resolve(distDir, 'index.html');
-          const distPublicAssets = path.resolve(distDir, 'assets');
 
           if (fs.existsSync(distIndex)) {
             fs.mkdirSync(focusosDir, {recursive: true});
             fs.copyFileSync(distIndex, path.resolve(focusosDir, 'index.html'));
           }
 
+          // Publish the active Salah Coach site and SEO files at the output root.
+          // The legacy /fr, /ar and /en folders contain an older Club Business page
+          // with a different brand identity. Do not publish those routes until they
+          // are rebuilt as consistent, crawlable Salah Coach language pages.
           if (fs.existsSync(websiteDir)) {
-            fs.cpSync(websiteDir, path.resolve(distDir, 'website'), {recursive: true, force: true});
-            if (fs.existsSync(websiteAssets)) {
-              fs.cpSync(websiteAssets, distPublicAssets, {recursive: true, force: true});
-            }
-            if (fs.existsSync(websiteIndex)) {
-              fs.copyFileSync(websiteIndex, distIndex);
+            const unpublishedLegacyRoutes = new Set(['fr', 'ar', 'en']);
+            for (const entry of fs.readdirSync(websiteDir)) {
+              if (unpublishedLegacyRoutes.has(entry)) {
+                continue;
+              }
+              const sourcePath = path.resolve(websiteDir, entry);
+              const destinationPath = path.resolve(distDir, entry);
+              fs.cpSync(sourcePath, destinationPath, {recursive: true, force: true});
             }
           }
         },

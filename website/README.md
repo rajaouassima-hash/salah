@@ -1,19 +1,43 @@
-# Club Business by Salah website
+# Salah Coach website
 
-Standalone multilingual marketing website added under `website/` to preserve the existing FocusOS application at the repository root.
+The active public landing page is `website/index.html`. The site uses French as its default language, with a client-side French / English / Arabic text selector.
 
-## Routes
-- `/fr/` — French primary landing page, SEO and registration form
-- `/ar/` — Arabic landing page
-- `/en/` — English landing page
+## Deployment architecture
 
-## Deployment
-Configure Vercel with **Root Directory = website** and Framework Preset = Other (static). The site uses relative static assets under `/assets`.
+The repository is built from its root with Vite. The Vite build hook copies the active files from `website/` into `dist/`, including the homepage, `assets/`, `robots.txt` and `sitemap.xml`. It also preserves the FocusOS app at `/focusos`.
 
-## Required before launch
-1. The current Vercel production URL is `https://salah-steel.vercel.app`. Canonical URLs, hreflang links, sitemap and robots.txt are configured for this domain. If you later connect a custom domain, update these URLs together.
-2. Set `window.SALAH_COACH_WHATSAPP` to the real WhatsApp number in international digits (country code, no + or spaces), for example by adding it before `script.js` in each page. The form intentionally does not send to a placeholder number.
-3. Add the trainer's real portrait and only verified student testimonials/results.
-4. Connect a real lead storage endpoint or CRM if registrations must be saved automatically. Currently, form submission prepares a WhatsApp message once the number is configured.
+Expected Vercel configuration for this architecture (confirm in project settings):
+- **Root Directory:** repository root (`.`)
+- **Build Command:** `npm run build`
+- **Output Directory:** `dist`
 
-No fabricated testimonials, student counts, or guaranteed outcomes are included.
+Do not set the Vercel Root Directory to `website` while relying on the repository-root Vite build hook.
+
+## SEO and locale routes
+
+- `/` — active Salah Coach landing page and current canonical URL.
+- `/robots.txt` — crawler policy and sitemap reference.
+- `/sitemap.xml` — currently lists only the active canonical homepage.
+- `/fr/`, `/ar/`, `/en/` — legacy Club Business pages. These are intentionally excluded from the production build until they are rewritten with consistent Salah Coach branding, localized unique content, correct pricing and a complete canonical / hreflang strategy.
+
+The language selector on the root page changes visible copy in the browser; it does not currently provide separate indexable language URLs. The default crawlable page is French. Do not add hreflang entries until real language-specific URLs exist.
+
+## Current offer
+
+- Group training: 429 DH per month.
+- Duration: two months.
+- Total: 858 DH.
+- Next cohort dates: to be confirmed.
+
+Keep the price in the page, registration flow and structured data synchronized.
+
+## Registration integration
+
+The registration form posts to the configured Google Apps Script Web App URL in `assets/script.js`. Preserve the existing endpoint and payload compatibility when changing the form. The form currently sends lead information to the configured Google Sheets integration; verify the sheet schema and test a submission after deployment.
+
+## Trust and content
+
+- Add the trainer's real portrait when available.
+- Replace illustrative external images with authentic, authorized programme photos.
+- Publish only verified testimonials and case studies.
+- Do not claim guaranteed results, employment, income or unsupported credentials.
