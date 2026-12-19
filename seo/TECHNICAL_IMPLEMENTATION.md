@@ -48,7 +48,16 @@ Expected repository-root Vercel configuration for this architecture:
 
 The connected Vercel project settings were not directly inspected. Confirm these values before merging or deploying. If Vercel is configured with Root Directory = `website`, the Vite plugin change will not run and the deployment plan must be adjusted.
 
-## Structured data decision\n\nGoogle retired the old Course Info search feature in 2025. The current Course list feature has separate eligibility requirements, including at least three genuine courses and an ItemList. Salah Coach currently presents one group programme with modules, not three separate courses. Keep Course list markup out until there are three distinct courses with their own content and URLs. Use WebSite structured data for the homepage site name instead.\n\n## Remaining technical work
+## Structured data decision\n\nGoogle retired the old Course Info search feature in 2025. The current Course list feature has separate eligibility requirements, including at least three genuine courses and an ItemList. Salah Coach currently presents one group programme with modules, not three separate courses. Keep Course list markup out until there are three distinct courses with their own content and URLs. Use WebSite structured data for the homepage site name instead.\n\n## Google Search documentation used
+
+- Site names and WebSite structured data: https://developers.google.com/search/docs/appearance/site-names
+- Course list structured data requirements (at least three distinct courses and an ItemList): https://developers.google.com/search/docs/appearance/structured-data/course
+- Google's 2025 retirement of the old Course Info search feature: https://developers.google.com/search/blog/2025/06/simplifying-search-results
+- Sitemap creation and submission: https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap
+- Title links: https://developers.google.com/search/docs/appearance/title-link
+- Snippets and meta descriptions: https://developers.google.com/search/docs/appearance/snippet
+
+## Remaining technical work
 
 - Run `npm run build` and `npm run lint` in the repository environment.
 - Verify `dist/index.html`, `dist/robots.txt`, `dist/sitemap.xml`, `dist/assets/script.js` exist after build.
