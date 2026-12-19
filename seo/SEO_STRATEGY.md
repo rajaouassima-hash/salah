@@ -32,7 +32,7 @@ These are strategic hypotheses. Validate them against actual enrolment and Searc
 | /coaching-marketing-digital/ | Coaching marketing digital Maroc | Separate one-to-one offer from group training |
 | /blog/ | Informational discovery | Publish only useful articles supported by first-hand examples |
 
-Do not create thin pages solely to target variants of the same keyword. Do not publish new routes until deployment, canonicals and sitemap are consistent.
+The current language selector changes content client-side and does not create distinct crawlable URLs. Do not list /ar/ or /en/ in the sitemap until those pages are rebuilt with unique localized content, correct branding, canonicals and hreflang. Do not create thin pages solely to target variants of the same keyword.
 
 ## Main landing-page content
 
