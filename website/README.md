@@ -48,3 +48,11 @@ The registration form posts to the configured Google Apps Script Web App URL in 
 - The FAQ appears twice: in the visible FAQ and in the JSON-LD `FAQPage`. Change both together.
 - WhatsApp contact: 07 17 62 69 67, pre-filled message "Inscription formation".
 - After a content change, update `<lastmod>` in `sitemap.xml` and the offer details in `llms.txt` if they changed.
+
+## Offer details (Club Business by Salah)
+
+The current offer is the "Formation initiale": 5 semaines, 22 heures, 1500 Dhs, en salle à Rabat Agdal ou en ligne partout au Maroc. If it changes, update every place together:
+- `index.html`: hero price, proof strip, offer card, programme CTA card, Infos pratiques, enrollment block and form, FAQ q2/q3/q5, JSON-LD `makesOffer` (and the FAQ JSON-LD, which must match the visible FAQ).
+- `assets/script.js`: `PROGRAM_TOTAL_PRICE` / `PROGRAM_LABEL` (sent to Google Sheets) and the fr/en/ar dictionaries.
+- `llms.txt` and the share image `assets/images/og-club-business.jpg`.
+Testimonials only state what each person learned or worked on. Add a quote, number or result only with the person's written agreement.
