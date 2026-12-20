@@ -456,3 +456,10 @@ h1,h2,h3{font-family:Manrope,"DM Sans",sans-serif;line-height:1.13;letter-spacin
 .coach-track b{color:var(--navy);font:800 15px Manrope,sans-serif}
 .coach-track span{color:var(--muted);font-size:13px;line-height:1.4}
 @media(max-width:600px){.coach-track{grid-template-columns:1fr}}
+/* Real coaching-session clip in the in-person card */
+.training-visual-video{margin:0;background:#0d2c66}
+.training-visual-video video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center top;display:block}
+.training-visual-video figcaption{position:absolute;inset-inline:0;bottom:0;display:flex;align-items:center;gap:8px;padding:30px 14px 12px;background:linear-gradient(180deg,rgba(9,25,54,0),rgba(9,25,54,.88));color:#fff;font-size:13px;font-weight:600;line-height:1.35}
+.tv-real{flex:none;padding:3px 8px;border-radius:999px;background:rgba(255,255,255,.18);font-size:11px;font-weight:800;letter-spacing:1px}
+.video-toggle{position:absolute;top:10px;inset-inline-end:10px;z-index:2;width:38px;height:38px;display:grid;place-items:center;border:0;border-radius:50%;background:rgba(9,25,54,.62);color:#fff;font-size:13px;cursor:pointer}
+.video-toggle:hover{background:rgba(9,25,54,.85)}
