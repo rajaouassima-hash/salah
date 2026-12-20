@@ -19,6 +19,13 @@
 5. Découvrir l'e-commerce & l'IA (ChatGPT et Claude)
 6. Réaliser un projet pratique
 
+## Le formateur
+
+- Salah Habchi : spécialiste marketing digital et growth, media buyer et formateur, basé à Casablanca. Plus de 5 ans d'expérience en media buying, stratégie de croissance et gestion de projet.
+- Fondateur de Digilak Agency (depuis 2023) : plus de 90 campagnes gérées sur Meta, Google, TikTok, Snapchat et LinkedIn.
+- Parcours : Sweetheart (brand growth manager, 2023–2024), Calmea (e-commerce growth manager, 2023–2024), B7R (marketplace project manager, 2022–2023).
+- Meta Certified (Meta Blueprint). Licence (bachelor) en informatique et marketing. Langues : arabe, français, anglais.
+
 ## Pages
 
 - [Formation Meta Ads au Maroc](https://salah-steel.vercel.app/formation-meta-ads-maroc/) : le volet publicité Facebook, Instagram et TikTok du programme.
