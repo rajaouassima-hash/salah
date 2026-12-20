@@ -450,3 +450,9 @@ h1,h2,h3{font-family:Manrope,"DM Sans",sans-serif;line-height:1.13;letter-spacin
 @media(max-width:600px){.steps-list{grid-template-columns:1fr}.steps-note{padding:20px}.steps-actions{width:100%}.steps-actions .btn{width:100%;justify-content:center}}
 /* The review form opens from "Laisser un avis" (anchor #feedback) and stays out of the buying path */
 .feedback-form:not(:target){display:none}
+/* Coach career track (facts from Salah's CV) */
+.coach-track{list-style:none;margin:24px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.coach-track li{display:flex;flex-direction:column;gap:3px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--ice)}
+.coach-track b{color:var(--navy);font:800 15px Manrope,sans-serif}
+.coach-track span{color:var(--muted);font-size:13px;line-height:1.4}
+@media(max-width:600px){.coach-track{grid-template-columns:1fr}}
