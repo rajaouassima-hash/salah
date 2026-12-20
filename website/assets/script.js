@@ -58,7 +58,7 @@ enrollment.addEventListener("submit",async e=>{
   status.textContent="Envoi de votre demande…";
   try{
     await fetch(GOOGLE_SHEETS_WEB_APP_URL,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(payload)});
-    status.textContent="Votre demande a été transmise. Pour aller plus vite, envoie « Inscription formation » sur WhatsApp : nous confirmons ta place et les modalités de paiement.";const waNext=document.getElementById("enrollWhatsapp");if(waNext)waNext.hidden=false;
+    trackEvent("generate_lead",{form_id:"enrollment",participation_mode:payload.participationMode||"",currency:"MAD",value:total});status.textContent="Votre demande a été transmise. Pour aller plus vite, envoie « Inscription formation » sur WhatsApp : nous confirmons ta place et les modalités de paiement.";const waNext=document.getElementById("enrollWhatsapp");if(waNext)waNext.hidden=false;
     notify("Demande transmise à Google Sheets.");
     enrollment.reset();
     totalPrice.textContent=PROGRAM_TOTAL_PRICE+" DH";
@@ -72,3 +72,8 @@ enrollment.addEventListener("submit",async e=>{
 });
 const feedback=document.getElementById("feedback");
 feedback.addEventListener("submit",async e=>{e.preventDefault();if(!feedback.reportValidity())return;const d=new FormData(feedback);const message=["AVIS — SALAH COACH","Prénom : "+d.get("reviewName"),"Note : "+d.get("rating")+"/5","Commentaire : "+d.get("reviewText")].join("\n");try{await copyText(message);document.getElementById("reviewStatus").textContent="Merci. Ton avis a été copié pour être envoyé et vérifié avant publication.";notify("Avis copié. Merci pour ton retour.")}catch(err){document.getElementById("reviewStatus").textContent="Copie indisponible. Merci de copier ton avis manuellement."}});
+
+// Conversion events for GA4 / Google Tag Manager. No personal data is sent.
+// Events wait in window.dataLayer until a tag is installed; nothing loads here.
+function trackEvent(name,params){try{(window.dataLayer=window.dataLayer||[]).push(Object.assign({event:name},params||{}));}catch(e){}}
+document.addEventListener("click",e=>{const link=e.target.closest&&e.target.closest('a[href*="wa.me/"]');if(!link)return;const section=link.closest("section[id],form[id],header,footer");trackEvent("contact_whatsapp",{link_location:section?(section.id||section.tagName.toLowerCase()):"page"});});
