@@ -31,7 +31,7 @@
 .prose .card-list a,.card-list a{display:block;text-decoration:none;font-weight:inherit;color:inherit;padding:24px;border:1px solid var(--line);border-radius:var(--radius);background:#fff;box-shadow:0 9px 26px rgba(30,67,125,.045);transition:transform .2s,border-color .2s}
 .card-list a:hover{transform:translateY(-3px);border-color:#bcd2f3}.card-list h3{font-size:18px;margin:8px 0;color:var(--navy)}.card-list p{font-size:14px;color:var(--muted);margin:0}
 .fact-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:12px;margin:6px 0 28px}
-.fact-grid div{padding:16px 18px;border:1px solid var(--line);border-radius:14px;background:#fff}.fact-grid b{display:block;color:var(--navy);font:800 18px Manrope,sans-serif}.fact-grid span{font-size:13px;color:var(--muted)}
+.fact-grid div{padding:16px 18px;border:1px solid var(--line);border-radius:14px;background:#fff}.fact-grid b{display:block;color:var(--navy);font:800 18px var(--font-display)}.fact-grid span{font-size:13px;color:var(--muted)}
 .prose .faq-list{margin-top:6px}.prose .faq-list p{padding:0 0 18px;font-size:15px}
 @media(max-width:1050px){.page-body{grid-template-columns:1fr;gap:34px}.side-card{position:static}}
 @media(max-width:760px){.page-hero{padding:48px 6% 40px}.page-body{padding:40px 6% 70px}.prose{font-size:15px}.cta-band{padding:26px}.prose table{display:block;overflow-x:auto}}
@@ -40,7 +40,7 @@
 .career-list li{position:relative;margin:0;padding:0 0 22px 22px}
 .career-list li:before{content:"";position:absolute;inset-inline-start:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:#fff;border:3px solid var(--blue)}
 .career-head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 12px;align-items:baseline}
-.career-head b{color:var(--navy);font:800 17px Manrope,sans-serif}
+.career-head b{color:var(--navy);font:800 17px var(--font-display)}
 .career-head span{color:var(--muted);font-size:13px;font-weight:600}
 .career-list .career-role{margin:2px 0 6px;color:var(--blue);font-weight:700;font-size:14px}
 .career-list p{margin:0}
