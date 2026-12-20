@@ -8,5 +8,22 @@
       "source": "/focusos/:path*",
       "destination": "/focusos/index.html"
     }
+  ],
+  "redirects": [
+    {
+      "source": "/club-business",
+      "destination": "/digilak/",
+      "permanent": false
+    },
+    {
+      "source": "/club-business/",
+      "destination": "/digilak/",
+      "permanent": false
+    },
+    {
+      "source": "/club-business/index.html",
+      "destination": "/digilak/",
+      "permanent": false
+    }
   ]
 }
