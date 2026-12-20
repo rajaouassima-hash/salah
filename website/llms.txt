@@ -27,6 +27,7 @@
 
 ## Guides
 
+- [Marketing digital : définition et leviers](https://salah-steel.vercel.app/guides/marketing-digital-c-est-quoi/)
 - [Stratégie marketing digital en 6 étapes](https://salah-steel.vercel.app/guides/strategie-marketing-digital/)
 - [Démarche marketing : les 5 étapes](https://salah-steel.vercel.app/guides/demarche-marketing/)
 - [E-commerce au Maroc : les bases pour débuter](https://salah-steel.vercel.app/guides/ecommerce-maroc-debuter/)
