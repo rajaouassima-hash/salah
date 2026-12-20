@@ -25,11 +25,10 @@ The language selector on the root page changes visible copy in the browser; it d
 ## Current offer
 
 - Group training: 429 DH per month.
-- Duration: two months.
-- Total: 858 DH.
+- Duration: three months (including a five-week intensive programme).
+- Total: 1 287 DH.
+- In-person location: Casablanca (online also available).
 - Next cohort dates: to be confirmed.
-
-Keep the price in the page, registration flow and structured data synchronized.
 
 ## Registration integration
 

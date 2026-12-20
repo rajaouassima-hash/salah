@@ -4,16 +4,14 @@
 
 ## Confirmed official group programme
 
-The user confirmed the current official offer:
+Confirmed by the owner on 2026-12-20 (replaces the 2-month / 858 DH / Rabat Agdal entry of 2026-12-19):
 
 - **429 DH per month**
-- **2 months**
-- **858 DH total**
-- Group training
+- **3 months** (including a five-week intensive programme)
+- **1 287 DH total**
+- Group training, in person in **Casablanca** or online
 
-This is the only public group-programme price to use in page copy, registration UI, WhatsApp enquiry messages and Course structured data.
-
-The obsolete 1,200 DH / five-week offer and the 500 DH editing add-on were removed from the active registration flow. Do not reintroduce them unless the user confirms a new, separate offer.
+Use only these facts in page copy, registration UI, WhatsApp messages, llms.txt and structured data.
 
 ## Still requiring confirmation
 
