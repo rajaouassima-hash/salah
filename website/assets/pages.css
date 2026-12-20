@@ -44,3 +44,6 @@
 .career-head span{color:var(--muted);font-size:13px;font-weight:600}
 .career-list .career-role{margin:2px 0 6px;color:var(--blue);font-weight:700;font-size:14px}
 .career-list p{margin:0}
+.session-figure{margin:4px 0 28px}
+.session-figure img{display:block;width:100%;height:auto;border-radius:14px;box-shadow:0 12px 28px rgba(12,36,77,.12)}
+.session-figure figcaption{margin-top:10px;color:var(--muted);font-size:14px}
