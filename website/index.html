@@ -174,10 +174,14 @@
   <span id="temoignages" class="gbs-anchor" aria-hidden="true"></span>
   <div class="gbs-dots" aria-hidden="true"></div>
   <div class="gbs-heading">
-    <span class="gbs-tag" data-i18n="leave_review">Laisser un avis</span>
-    <h2 data-i18n="review_invite_title">Partage ton expérience.</h2>
-    <p data-i18n="review_invite_desc">Ton retour aide les prochains participants à prendre une décision éclairée.</p>
+    <span class="gbs-tag" data-i18n="reviews_kicker">RETOURS D'EXPÉRIENCE</span>
+    <h2 data-i18n="reviews_title">La progression se construit sur le terrain.</h2>
+    <p data-i18n="reviews_desc">Nous publierons ici les retours authentiques des apprenants, avec leur accord.</p>
     <p class="gbs-disclaimer" data-i18n="review_verification_note">Les avis ne sont publiés qu’après vérification et accord explicite de leur auteur. Aucun témoignage n’est affiché ici pour le moment.</p>
+  </div>
+  <div class="gbs-feedback">
+    <div><h3 data-i18n="review_invite_title">Partage ton expérience.</h3><p data-i18n="review_invite_desc">Ton retour aide les prochains participants à prendre une décision éclairée.</p></div>
+    <a class="btn btn-outline" href="#feedback" data-i18n="leave_review">Laisser un avis ↗</a>
   </div>
   <form class="feedback-form" id="feedback"><h3 data-i18n="feedback_title">Partager mon avis</h3><div class="form-grid"><label><span data-i18n="first_name">Prénom</span><input name="reviewName" required maxlength="60" placeholder="Ton prénom"></label><label><span data-i18n="rating">Ta note</span><select name="rating" required><option value="" data-i18n="choose_rating">Choisir une note</option><option value="5" data-i18n="rating_5">★★★★★ — Excellent</option><option value="4" data-i18n="rating_4">★★★★ — Très bien</option><option value="3" data-i18n="rating_3">★★★ — Bien</option><option value="2" data-i18n="rating_2">★★ — À améliorer</option><option value="1" data-i18n="rating_1">★ — Décevant</option></select></label></div><label><span data-i18n="your_review">Ton commentaire</span><textarea name="reviewText" rows="4" minlength="30" maxlength="600" required placeholder="Décris ton expérience (30 caractères minimum)"></textarea></label><button class="btn btn-outline" type="submit" data-i18n="prepare_review">Préparer mon avis</button><p class="form-status" id="reviewStatus" aria-live="polite"></p><small class="privacy-note" data-i18n="review_privacy">Ton avis ne sera pas publié automatiquement. Il sera préparé pour validation.</small></form>
 </section>
