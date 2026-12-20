@@ -19,6 +19,18 @@
 5. Découvrir l'e-commerce & l'IA (ChatGPT et Claude)
 6. Réaliser un projet pratique
 
+## Pages
+
+- [Formation Meta Ads au Maroc](https://salah-steel.vercel.app/formation-meta-ads-maroc/) : le volet publicité Facebook, Instagram et TikTok du programme.
+- [Coaching marketing digital one-to-one](https://salah-steel.vercel.app/coaching-marketing-one-to-one/) : diagnostic, audit, offre, plan d'action.
+- [Salah Habchi, le formateur](https://salah-steel.vercel.app/formateur/salah-habchi/) : parcours, expertises, méthode.
+
+## Guides
+
+- [Stratégie marketing digital en 6 étapes](https://salah-steel.vercel.app/guides/strategie-marketing-digital/)
+- [Démarche marketing : les 5 étapes](https://salah-steel.vercel.app/guides/demarche-marketing/)
+- [E-commerce au Maroc : les bases pour débuter](https://salah-steel.vercel.app/guides/ecommerce-maroc-debuter/)
+
 ## À savoir
 
 - Ce n'est pas un diplôme ni une certification reconnue.
