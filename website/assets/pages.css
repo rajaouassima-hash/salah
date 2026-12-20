@@ -1,0 +1,37 @@
+/* Inner pages (guides, offers, trainer). Reuses the tokens and components of style.css. */
+.page-hero{padding:72px 9% 56px;background:radial-gradient(ellipse at 85% 30%,rgba(79,134,237,.14),transparent 40%),linear-gradient(180deg,#fff 0%,#f4f8ff 100%);border-bottom:1px solid var(--line)}
+.page-hero h1{font-size:clamp(34px,4.4vw,54px);max-width:900px;margin:18px 0 16px}
+.page-hero .hero-lead{max-width:720px}
+.breadcrumb{display:flex;flex-wrap:wrap;gap:8px;font-size:12px;color:var(--muted);list-style:none}
+.breadcrumb a{color:var(--blue);font-weight:700}.breadcrumb li+li:before{content:"/";margin-right:8px;color:#b4c3da}
+.byline{margin-top:18px;font-size:13px;color:var(--muted)}.byline a{color:var(--navy);font-weight:700}
+.page-body{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:56px;padding:64px 9% 90px;align-items:start}
+.page-body.single{grid-template-columns:minmax(0,1fr)}
+.prose{max-width:780px;color:#3b4d6b;font-size:16px;line-height:1.85}
+.prose h2{font-size:clamp(25px,2.6vw,32px);letter-spacing:-.6px;margin:48px 0 14px}
+.prose h3{font-size:19px;letter-spacing:-.3px;margin:30px 0 10px}
+.prose p{margin:0 0 16px}.prose ul,.prose ol{margin:0 0 18px 22px}.prose li{margin:6px 0}
+.prose strong{color:var(--navy)}.prose a{color:var(--blue);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.prose table{width:100%;border-collapse:collapse;margin:8px 0 24px;font-size:14px;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.prose th,.prose td{padding:12px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}.prose th{background:var(--ice);color:var(--navy);font-weight:800}
+.answer-box{margin:0 0 30px;padding:22px 24px;border:1px solid #cfe0fa;border-left:4px solid var(--blue);border-radius:14px;background:var(--ice)}
+.answer-box p{margin:0;color:var(--navy)}.answer-box .section-kicker{margin-bottom:8px}
+.note-box{margin:24px 0;padding:18px 20px;border:1px dashed #c3d4ee;border-radius:12px;background:#fff;font-size:14px}
+.side-card{position:sticky;top:110px;padding:26px;border:1px solid var(--line);border-radius:var(--radius);background:#fff;box-shadow:var(--soft-shadow)}
+.side-card h2{font-size:20px;letter-spacing:-.3px;margin:10px 0}.side-card p{font-size:14px;color:var(--muted);margin-bottom:16px}
+.side-card ul{list-style:none;margin:0 0 18px}.side-card li{padding:8px 0;border-bottom:1px solid var(--line);font-size:14px}.side-card li a{color:var(--navy);font-weight:700}
+.side-card .btn{width:100%}
+.toc{margin:0 0 34px;padding:20px 22px;border:1px solid var(--line);border-radius:14px;background:#fff}
+.toc ol{margin:8px 0 0 20px;font-size:14px}.toc a{color:var(--navy);font-weight:700;text-decoration:none}
+.cta-band{margin:54px 0 0;padding:34px;border-radius:var(--radius-lg);background:linear-gradient(135deg,var(--navy),var(--navy-2));color:#fff}
+.cta-band h2{color:#fff;margin:8px 0 10px;font-size:clamp(24px,2.6vw,30px)}.cta-band p{color:#d6e3fb;margin-bottom:20px}
+.cta-band .section-kicker{color:#9cc0ff}.cta-band .btn{background:#fff;color:var(--navy);border-color:#fff}
+.cta-band .actions{display:flex;flex-wrap:wrap;gap:14px;align-items:center}.cta-band .inline-link{color:#fff}
+.card-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px;margin:10px 0 30px}
+.prose .card-list a,.card-list a{display:block;text-decoration:none;font-weight:inherit;color:inherit;padding:24px;border:1px solid var(--line);border-radius:var(--radius);background:#fff;box-shadow:0 9px 26px rgba(30,67,125,.045);transition:transform .2s,border-color .2s}
+.card-list a:hover{transform:translateY(-3px);border-color:#bcd2f3}.card-list h3{font-size:18px;margin:8px 0;color:var(--navy)}.card-list p{font-size:14px;color:var(--muted);margin:0}
+.fact-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:12px;margin:6px 0 28px}
+.fact-grid div{padding:16px 18px;border:1px solid var(--line);border-radius:14px;background:#fff}.fact-grid b{display:block;color:var(--navy);font:800 18px Manrope,sans-serif}.fact-grid span{font-size:13px;color:var(--muted)}
+.prose .faq-list{margin-top:6px}.prose .faq-list p{padding:0 0 18px;font-size:15px}
+@media(max-width:1050px){.page-body{grid-template-columns:1fr;gap:34px}.side-card{position:static}}
+@media(max-width:760px){.page-hero{padding:48px 6% 40px}.page-body{padding:40px 6% 70px}.prose{font-size:15px}.cta-band{padding:26px}.prose table{display:block;overflow-x:auto}}
