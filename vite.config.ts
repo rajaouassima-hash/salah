@@ -41,7 +41,8 @@ export default defineConfig(() => {
           // with a different brand identity. Do not publish those routes until they
           // are rebuilt as consistent, crawlable Salah Coach language pages.
           if (fs.existsSync(websiteDir)) {
-            const unpublishedLegacyRoutes = new Set(['fr', 'ar', 'en']);
+            // README.md holds internal notes and must not be served publicly.
+            const unpublishedLegacyRoutes = new Set(['fr', 'ar', 'en', 'README.md']);
             for (const entry of fs.readdirSync(websiteDir)) {
               if (unpublishedLegacyRoutes.has(entry)) {
                 continue;
