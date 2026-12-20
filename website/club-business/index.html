@@ -25,7 +25,7 @@
     *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;color:var(--ink);background:#fff;font:400 15px/1.7 "DM Sans",sans-serif}a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit}.wrap{width:min(1160px,90%);margin:auto}
     .topline{background:var(--navy);color:#dce8ff;font-size:10px;letter-spacing:.12em;text-align:center;padding:9px 15px}.topline b{color:#fff}
     header{height:78px;position:sticky;top:0;z-index:20;background:rgba(255,255,255,.95);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}.head{height:100%;display:flex;align-items:center;justify-content:space-between;gap:25px}
-    .brand{display:flex;align-items:center;gap:12px;font:800 14px Manrope,sans-serif;letter-spacing:.04em;color:var(--navy)}.brand img{display:block;width:142px;height:auto;max-height:42px;object-fit:contain}.brand small{display:block;font:700 8px "DM Sans";letter-spacing:.18em;color:var(--muted);margin-top:2px}
+    .brand{display:flex;align-items:center;gap:12px;font:800 14px Manrope,sans-serif;letter-spacing:.04em;color:var(--navy)}.brand img{display:block;width:142px;height:auto;max-height:42px;object-fit:contain}.brand-tagline{font:600 9px "DM Sans",sans-serif;letter-spacing:.04em;color:var(--muted);padding-left:12px;border-left:1px solid var(--line)}
     nav{display:flex;gap:23px;align-items:center}nav a{font-size:12px;font-weight:700;color:#60718c}nav a:hover{color:var(--blue)}.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--blue);color:#fff;padding:14px 20px;border:0;border-radius:9px;font-size:12px;font-weight:800;box-shadow:0 9px 24px #2867d82c;transition:.2s;cursor:pointer}.btn:hover{background:var(--navy);transform:translateY(-2px)}.btn.light{background:#fff;color:var(--navy);border:1px solid var(--line);box-shadow:none}.btn.light:hover{background:var(--ice)}.menu{display:none;background:none;border:0;color:var(--navy);font-size:25px;cursor:pointer}
     .hero{position:relative;overflow:hidden;padding:82px 0 76px;background:linear-gradient(110deg,#fff 0%,#fff 48%,#f0f6ff 100%)}.hero:after{content:"";position:absolute;width:520px;height:520px;border:1px solid #2867d81c;border-radius:50%;right:-160px;top:-180px;box-shadow:0 0 0 55px #2867d808,0 0 0 110px #2867d805;pointer-events:none}
     .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:50px;position:relative;z-index:1}.eyebrow,.kicker{display:inline-flex;align-items:center;gap:9px;color:var(--blue);font-size:10px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}.dot{width:7px;height:7px;background:var(--blue);border-radius:50%;box-shadow:0 0 0 5px #2867d817}
@@ -50,7 +50,7 @@
 <body>
   <div class="topline">DIGILAK <b>·</b> STRATÉGIE <b>·</b> ACQUISITION <b>·</b> CONVERSION</div>
   <header><div class="wrap head">
-    <a class="brand" href="https://www.digilak.com/" aria-label="Digilak, accueil"><img src="https://www.digilak.com/images/digilak-logo-dark.svg" alt="Digilak — Construisons votre croissance"></a>
+    <a class="brand" href="https://www.digilak.com/" aria-label="Digilak, accueil"><img src="https://www.digilak.com/images/digilak-logo-dark.svg" alt="Digilak"><span class="brand-tagline">Construisons votre croissance.</span></a>
     <button class="menu" id="menu" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
     <nav id="nav"><a href="#probleme">Vos enjeux</a><a href="#systeme">Notre système</a><a href="#secteurs">Secteurs</a><a href="#methode">Méthode</a><a href="#faq">FAQ</a></nav>
     <a class="btn" href="#diagnostic">Demander un diagnostic B2B <span>↗</span></a>
@@ -59,8 +59,8 @@
     <section class="hero"><div class="wrap hero-grid">
       <div><span class="eyebrow"><i class="dot"></i> ACQUISITION & CROISSANCE · MAROC</span>
         <h1>Transformez votre acquisition B2B en un véritable <em>système de croissance.</em></h1>
-        <p class="lead">Établissement d’enseignement, organisme de formation, fabricant, fournisseur ou distributeur : DIGILAK construit votre système d’acquisition B2B pour identifier les bonnes entreprises, atteindre les décideurs et développer vos opportunités commerciales.</p>
-        <div class="hero-actions"><a class="btn" href="#diagnostic">Demander un diagnostic B2B <span>↗</span></a><a class="btn light" href="#systeme">Découvrir notre méthode ↓</a></div>
+        <p class="lead">De la stratégie à la génération de leads, jusqu'au suivi commercial : nous construisons les systèmes qui vous aident à identifier les bonnes entreprises, attirer les décideurs et développer vos opportunités commerciales.</p>
+        <div class="hero-actions"><a class="btn" href="#diagnostic">Demander un diagnostic B2B <span>↗</span></a><a class="btn light" href="#systeme">Découvrir notre approche ↓</a></div>
         <div class="microproof"><span class="avatar">D.</span><span><strong>Une approche orientée business.</strong><br>Stratégie · Publicité · Conversion · Suivi commercial</span></div>
       </div>
       <div class="visual" aria-label="Illustration du système d'acquisition DIGILAK"><div class="visual-panel"><div class="panel-top"><span>DIGILAK / GROWTH SYSTEM</span><span>01 — 05</span></div><div class="panel-title">Value<span> → </span>Growth</div><div class="panel-sub">OFFRE · ACQUISITION · CONVERSION</div><div class="bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="panel-bottom"><span>FROM INTEREST TO CUSTOMERS</span><b>DIGILAK</b></div></div><div class="float one"><span class="float-icon">◇</span><b>Une offre différenciante</b>Votre valeur devient claire</div><div class="float two"><span class="float-icon">↗</span><b>Un parcours structuré</b>Du prospect au client</div></div>
@@ -163,12 +163,13 @@
       const source=location.href;
       const message='Bonjour DIGILAK, je souhaite demander un diagnostic de mon système d’acquisition.\n\n'+fields.map(([k,v])=>k+': '+v).join('\n')+'\n\nPage source: '+source+(utm.length?'\n'+utm.map(([k,v])=>k+': '+v).join('\n'):'');
       const whatsapp='https://wa.me/212717626967?text='+encodeURIComponent(message);
-      const opened=window.open(whatsapp,'_blank','noopener,noreferrer');
+      const opened=window.open(whatsapp,'_blank');
       if(!opened){
         errorBox.textContent='Votre navigateur a bloqué l’ouverture de WhatsApp. Autorisez les fenêtres contextuelles puis réessayez.';
         errorBox.style.display='block';
         return;
       }
+      opened.opener=null;
       submissionInProgress=true;
       submitButton.disabled=true;
       submitButton.textContent='DEMANDE PRÉPARÉE — CONFIRMEZ DANS WHATSAPP';
