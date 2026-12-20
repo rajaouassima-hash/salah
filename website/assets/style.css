@@ -435,3 +435,18 @@ h1,h2,h3{font-family:Manrope,"DM Sans",sans-serif;line-height:1.13;letter-spacin
 @media(max-width:760px){.feedback-form input,.feedback-form select,.feedback-form textarea,.enroll-form input,.enroll-form select,.enroll-form textarea{font-size:16px}}
 .offer-label b{white-space:nowrap}
 @media(max-width:480px){.offer-label{font-size:10px;letter-spacing:1px}.offer-label b{font-size:10px}}
+/* Registration steps (replaces the empty photo placeholders) */
+.steps-section{background:#fff}
+.steps-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:none}
+.step-card{position:relative;padding:28px 24px;border:1px solid var(--line);border-radius:var(--radius);background:linear-gradient(180deg,#fff,var(--ice));box-shadow:0 12px 32px rgba(30,67,125,.05)}
+.step-number{display:inline-grid;place-items:center;width:44px;height:44px;margin-bottom:18px;border-radius:12px;background:var(--sky);color:var(--blue);font:800 15px Manrope,"DM Sans",Arial,sans-serif}
+.step-card h3{margin:0 0 8px;font-size:18px;line-height:1.35;color:var(--navy)}
+.step-card p{margin:0;font-size:14px;line-height:1.75;color:var(--muted)}
+.steps-note{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px;margin-top:24px;padding:22px 26px;border:1px solid #cbdcf5;border-radius:var(--radius);background:var(--sky)}
+.steps-note p{margin:0;font-size:15px;color:var(--ink)}
+.steps-note strong{color:var(--navy)}
+.steps-actions{display:flex;flex-wrap:wrap;align-items:center;gap:20px}
+@media(max-width:1050px){.steps-list{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.steps-list{grid-template-columns:1fr}.steps-note{padding:20px}.steps-actions{width:100%}.steps-actions .btn{width:100%;justify-content:center}}
+/* The review form opens from "Laisser un avis" (anchor #feedback) and stays out of the buying path */
+.feedback-form:not(:target){display:none}
