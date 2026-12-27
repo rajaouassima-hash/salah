@@ -44,6 +44,56 @@
     @media(max-width:900px){nav{gap:14px}.hero-grid{gap:22px}.cards{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:repeat(2,1fr)}.sector-grid{grid-template-columns:1fr 1fr}.split{gap:25px}.form-layout{gap:25px}}
     @media(max-width:650px){.wrap{width:90%}.sector-grid{grid-template-columns:1fr}.sector-list{grid-template-columns:1fr 1fr}header{height:68px}.menu{display:block}nav{display:none;position:absolute;top:68px;left:0;right:0;padding:20px 5%;background:#fff;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}nav.open{display:flex}.head>.btn{display:none}.hero{padding:58px 0 43px}.hero-grid,.split,.form-layout{grid-template-columns:1fr}.visual{min-height:355px}.visual-panel{min-height:310px}.panel-title{margin-top:48px}.float.one{left:0;top:6px}.float.two{right:0;bottom:5px}.trust-grid{grid-template-columns:repeat(2,1fr)}section.content{padding:64px 0}.section-head{display:block}.section-head>p{margin-top:12px}.cards{grid-template-columns:1fr}.checklist{grid-template-columns:1fr}.proof{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}.form-aside{position:static}.lead-form{padding:20px}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.final-grid,.foot{display:block}.final .btn{margin-top:15px}}
     @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+  
+    /* Markeio reference adaptation: editorial, image-led layout; Digilak content and identity retained. */
+    :root{--navy:#102a56;--blue:#2867d8;--pale:#eef3fa;--ice:#f6f8fb;--ink:#182b49;--muted:#65748a;--line:#dfe5ed;--shadow:0 22px 60px rgba(16,42,86,.10);--radius:5px}
+    .topline{letter-spacing:.16em;padding:10px 15px}
+    header{height:82px;background:rgba(255,255,255,.97)}
+    .brand img{width:150px}
+    nav{gap:27px}
+    nav a{font-size:11px;letter-spacing:.015em}
+    .btn{border-radius:4px;padding:15px 22px;letter-spacing:.025em}
+    .hero{padding:76px 0 82px;background:linear-gradient(115deg,#fff 0%,#fff 53%,#f3f6fb 100%)}
+    .hero-grid{grid-template-columns:1fr 1fr;gap:66px}
+    h1{font-size:clamp(42px,5.15vw,67px);line-height:1.04;letter-spacing:-.06em}
+    .lead{font-size:15px;max-width:560px}
+    .visual{min-height:485px}
+    .visual-panel{width:min(430px,94%);min-height:425px;padding:30px;border-radius:5px;background:linear-gradient(180deg,rgba(10,29,57,.08) 5%,rgba(10,29,57,.78) 100%),url('https://www.digilak.com/images/curated/home-hero.webp') center/cover no-repeat;box-shadow:0 28px 65px rgba(16,42,86,.20)}
+    .visual-panel:before,.visual-panel:after{border-radius:0;border-color:#ffffff45}
+    .panel-title{font-size:clamp(46px,5vw,67px);margin-top:90px}
+    .bars{opacity:.72}
+    .float{border-radius:4px;padding:15px 17px}
+    .trust{padding:27px 0}
+    .trust-item{padding-left:22px}
+    section.content{padding:96px 0}
+    .section-head{margin-bottom:42px}
+    .section-head h2{font-size:clamp(33px,4vw,49px);line-height:1.08}
+    .cards{gap:13px}
+    .card{border-radius:4px;padding:27px 25px;box-shadow:none}
+    .card:hover{transform:translateY(-3px);box-shadow:0 18px 45px rgba(16,42,86,.09)}
+    .symbol{border-radius:4px}
+    .statement{border-radius:4px;min-height:330px}
+    .check{border-radius:4px}
+    .sector-card{border-radius:4px;box-shadow:none}
+    .sector-image{height:220px}
+    .sector-body{padding:27px}
+    .sector-body h3{font-size:25px;line-height:1.12}
+    .sector-outcome{border-radius:0}
+    .step{padding:21px 16px 0}
+    .proof-card{border-radius:4px}
+    .lead-form{border-radius:4px;box-shadow:0 18px 50px rgba(16,42,86,.08)}
+    .field input,.field select,.field textarea{border-radius:4px}
+    .final{background:linear-gradient(110deg,#102a56,#1c4f9e 72%,#2867d8)}
+    @media(max-width:650px){
+      .hero{padding:54px 0 48px}
+      .hero-grid{gap:20px}
+      .visual{min-height:390px}
+      .visual-panel{min-height:350px}
+      .panel-title{margin-top:60px}
+      section.content{padding:68px 0}
+      .sector-image{height:190px}
+    }
+
   </style>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Acquisition System by Digilak","url":"https://digilak.com","description":"Stratégie de croissance, acquisition de prospects et optimisation de conversion pour les entreprises.","areaServed":{"@type":"Country","name":"Morocco"},"knowsAbout":["B2B lead generation","Growth strategy","Paid acquisition","Conversion optimization","CRM"]}</script>
 </head>
